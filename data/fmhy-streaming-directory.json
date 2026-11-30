@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-11-29T13:27:03.578Z",
+  "fetchedAt": "2026-11-30T15:30:40.791Z",
   "entryCount": 223,
   "categories": [
     "Stream Aggregators",
@@ -17,24 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 Catflix",
-      "description": "4K / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "Catflix",
-          "url": "https://catflix.mov/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/mSKTq4FnC"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 PopcornMovies or BingeBox",
@@ -68,12 +50,12 @@
         },
         {
           "label": "Discord",
-          "url": "https://discord.com/invite/ekUMJ7WVnW"
+          "url": "https://discord.com/invite/rgrcFuRRS"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Atlantic](https://atlantic.bz/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/ekUMJ7WVnW)"
+      "sourceLine": "🌟 **[Atlantic](https://atlantic.bz/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/rgrcFuRRS)"
     },
     {
       "category": "Stream Aggregators",
@@ -250,7 +232,7 @@
     {
       "category": "Stream Aggregators",
       "title": "🌟 Vumeto",
-      "description": "4K / Dual Audio / Ad-Toggle",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
           "label": "Vumeto",
@@ -259,7 +241,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / Ad-Toggle"
+      "sourceLine": "🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -297,21 +279,21 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Reelix or Coreflix",
-      "description": "4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)",
+      "title": "🌟 Catflix",
+      "description": "4K / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "Reelix",
-          "url": "https://reelix.ac/"
+          "label": "Catflix",
+          "url": "https://catflix.mov/"
         },
         {
-          "label": "Coreflix",
-          "url": "https://coreflix.tv/"
+          "label": "Discord",
+          "url": "https://discord.gg/mSKTq4FnC"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)"
+      "sourceLine": "🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)"
     },
     {
       "category": "Stream Aggregators",
@@ -563,12 +545,16 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ moanatv.",
+      "title": "⭐ moanatv., 2",
       "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
           "label": "moanatv.",
           "url": "https://lfmx.app/"
+        },
+        {
+          "label": "2",
+          "url": "https://moanatv.live/"
         },
         {
           "label": "Discord",
@@ -577,7 +563,25 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[moanatv.](https://lfmx.app/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
+      "sourceLine": "⭐ **[moanatv.](https://lfmx.app/)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Reelix or Coreflix",
+      "description": "4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)",
+      "links": [
+        {
+          "label": "Reelix",
+          "url": "https://reelix.ac/"
+        },
+        {
+          "label": "Coreflix",
+          "url": "https://coreflix.tv/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)"
     },
     {
       "category": "Stream Aggregators",
@@ -847,6 +851,20 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "Plyx",
+      "description": "1080p / Dual Audio / External Subs",
+      "links": [
+        {
+          "label": "Plyx",
+          "url": "https://plyx.cc/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "Zenox",
       "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
       "links": [
@@ -1068,20 +1086,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[driftly](https://driftly.live/) - 4K / Pop up + Redirect Free"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "Plyx",
-      "description": "1080p / Dual Audio / External Subs",
-      "links": [
-        {
-          "label": "Plyx",
-          "url": "https://plyx.cc/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs"
     },
     {
       "category": "Stream Aggregators",
@@ -2181,46 +2185,6 @@
     },
     {
       "category": "Multi-Server",
-      "title": "CineWave",
-      "description": "22 Sources",
-      "links": [
-        {
-          "label": "CineWave",
-          "url": "https://watch.cinewave.qzz.io/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[CineWave](https://watch.cinewave.qzz.io/) - 22 Sources"
-    },
-    {
-      "category": "Multi-Server",
-      "title": "HydraHD, 2",
-      "description": "13 Sources / Status / Telegram",
-      "links": [
-        {
-          "label": "HydraHD",
-          "url": "https://hydrahd.gd/"
-        },
-        {
-          "label": "2",
-          "url": "https://hydrahd.com/"
-        },
-        {
-          "label": "Status",
-          "url": "https://hydrahd.info/"
-        },
-        {
-          "label": "Telegram",
-          "url": "https://t.me/HDHYDRAHD"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[HydraHD](https://hydrahd.gd/), [2](https://hydrahd.com/) - 13 Sources / [Status](https://hydrahd.info/) / [Telegram](https://t.me/HDHYDRAHD)"
-    },
-    {
-      "category": "Multi-Server",
       "title": "AuroraScreen, 2",
       "description": "4 Sources / Discord",
       "links": [
@@ -2283,6 +2247,32 @@
     },
     {
       "category": "Multi-Server",
+      "title": "HydraHD, 2",
+      "description": "13 Sources / Status / Telegram",
+      "links": [
+        {
+          "label": "HydraHD",
+          "url": "https://hydrahd.gd/"
+        },
+        {
+          "label": "2",
+          "url": "https://hydrahd.com/"
+        },
+        {
+          "label": "Status",
+          "url": "https://hydrahd.info/"
+        },
+        {
+          "label": "Telegram",
+          "url": "https://t.me/HDHYDRAHD"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[HydraHD](https://hydrahd.gd/), [2](https://hydrahd.com/) - 13 Sources / [Status](https://hydrahd.info/) / [Telegram](https://t.me/HDHYDRAHD)"
+    },
+    {
+      "category": "Multi-Server",
       "title": "HDToday",
       "description": "38 Sources / Pop up + Redirect Free",
       "links": [
@@ -2308,6 +2298,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Cineshine](https://cineshine.org/) - 38 Sources / Pop up + Redirect Free"
+    },
+    {
+      "category": "Multi-Server",
+      "title": "CineWave",
+      "description": "22 Sources",
+      "links": [
+        {
+          "label": "CineWave",
+          "url": "https://watch.cinewave.qzz.io/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[CineWave](https://watch.cinewave.qzz.io/) - 22 Sources"
     },
     {
       "category": "Multi-Server",
@@ -2362,12 +2366,12 @@
       "links": [
         {
           "label": "Heartive",
-          "url": "https://heartiveplaystv.pages.dev/"
+          "url": "https://heartivewatch.pages.dev/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Heartive](https://heartiveplaystv.pages.dev/) - 12 Sources / Popup + Redirect Free"
+      "sourceLine": "[Heartive](https://heartivewatch.pages.dev/) - 12 Sources / Popup + Redirect Free"
     },
     {
       "category": "Multi-Server",
@@ -3720,7 +3724,7 @@
     {
       "category": "Streaming Apps",
       "title": "⭐ ⁠VyseTV",
-      "description": "Streaming App / Windows, macOS, Linux / Discord",
+      "description": "Streaming App / Usenet Support / Windows, macOS, Linux / Discord",
       "links": [
         {
           "label": "⁠VyseTV",
@@ -3733,7 +3737,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[⁠VyseTV](https://vysetv.cc/)** - Streaming App / Windows, macOS, Linux / [Discord](https://discord.gg/bbkVHRHnRk)"
+      "sourceLine": "⭐ **[⁠VyseTV](https://vysetv.cc/)** - Streaming App / Usenet Support / Windows, macOS, Linux / [Discord](https://discord.gg/bbkVHRHnRk)"
     },
     {
       "category": "Streaming Apps",
