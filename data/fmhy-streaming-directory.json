@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-11-30T15:30:40.791Z",
-  "entryCount": 223,
+  "fetchedAt": "2026-12-01T22:42:07.461Z",
+  "entryCount": 224,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,24 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 PopcornMovies or BingeBox",
-      "description": "4K / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "PopcornMovies",
-          "url": "https://popcornmovies.st/"
-        },
-        {
-          "label": "BingeBox",
-          "url": "https://bingebox.ac/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.ac/) - 4K / External Subs / Ad-Toggle"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 Atlantic or fprime",
@@ -297,45 +279,21 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Rive, 2, 3, 4 or CorsFlix, 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status / Discord",
+      "title": "🌟 PopcornMovies or BingeBox",
+      "description": "4K / External Subs / Ad-Toggle",
       "links": [
         {
-          "label": "Rive",
-          "url": "https://www.rivestream.app/"
+          "label": "PopcornMovies",
+          "url": "https://popcornmovies.st/"
         },
         {
-          "label": "2",
-          "url": "https://rivestream.st/"
-        },
-        {
-          "label": "3",
-          "url": "https://rivestream.pro/"
-        },
-        {
-          "label": "4",
-          "url": "https://rivestream.cz/"
-        },
-        {
-          "label": "CorsFlix",
-          "url": "https://watch.corsflix.net"
-        },
-        {
-          "label": "2",
-          "url": "https://watch.corsflix.dpdns.org"
-        },
-        {
-          "label": "Status",
-          "url": "https://rentry.co/rivestream"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/6xJmJja8fV"
+          "label": "BingeBox",
+          "url": "https://bingebox.ac/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream) / [Discord](https://discord.gg/6xJmJja8fV)"
+      "sourceLine": "🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.ac/) - 4K / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -585,6 +543,66 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ Rive, 2, 3, 4 or CorsFlix, 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status / Discord",
+      "links": [
+        {
+          "label": "Rive",
+          "url": "https://www.rivestream.app/"
+        },
+        {
+          "label": "2",
+          "url": "https://rivestream.st/"
+        },
+        {
+          "label": "3",
+          "url": "https://rivestream.pro/"
+        },
+        {
+          "label": "4",
+          "url": "https://rivestream.cz/"
+        },
+        {
+          "label": "CorsFlix",
+          "url": "https://watch.corsflix.net"
+        },
+        {
+          "label": "2",
+          "url": "https://watch.corsflix.dpdns.org"
+        },
+        {
+          "label": "Status",
+          "url": "https://rentry.co/rivestream"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/6xJmJja8fV"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream) / [Discord](https://discord.gg/6xJmJja8fV)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Sleepy",
+      "description": "4K / External Subs / Pop up + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Sleepy",
+          "url": "https://sleepy.lat/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/uqHZy7NPRt"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Sleepy](https://sleepy.lat/) - 4K / External Subs / Pop up + Redirect Free / [Discord](https://discord.gg/uqHZy7NPRt)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "Lightflix or Afterdusk",
       "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
@@ -662,24 +680,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[ThugTV](https://thugtv.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "Sleepy",
-      "description": "4K / External Subs / Pop up + Redirect Free / Discord",
-      "links": [
-        {
-          "label": "Sleepy",
-          "url": "https://sleepy.lat/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/uqHZy7NPRt"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Sleepy](https://sleepy.lat/) - 4K / External Subs / Pop up + Redirect Free / [Discord](https://discord.gg/uqHZy7NPRt)"
     },
     {
       "category": "Stream Aggregators",
@@ -1014,7 +1014,7 @@
     {
       "category": "Stream Aggregators",
       "title": "CinemaOS, 2, 3, 4",
-      "description": "1080p / Dual Audio / External Subs / Ad-Toggle / Discord",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
           "label": "CinemaOS",
@@ -1039,7 +1039,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[CinemaOS](https://cinemaos.live/), [2](https://cinemaos.tech/), [3](https://cinemaos.me), [4](https://cinemaos.in) - 1080p / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/38yFnFCJnA)"
+      "sourceLine": "[CinemaOS](https://cinemaos.live/), [2](https://cinemaos.tech/), [3](https://cinemaos.me), [4](https://cinemaos.in) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/38yFnFCJnA)"
     },
     {
       "category": "Stream Aggregators",
@@ -1593,6 +1593,20 @@
     },
     {
       "category": "Dedicated-Server",
+      "title": "⭐ LE MOVIE",
+      "description": "4K / Dual Audio / Pop up + Redirect Free",
+      "links": [
+        {
+          "label": "LE MOVIE",
+          "url": "https://lemovie.site/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[LE MOVIE](https://lemovie.site/)** - 4K / Dual Audio / Pop up + Redirect Free"
+    },
+    {
+      "category": "Dedicated-Server",
       "title": "⭐ NEPU, 2, 3",
       "description": "4K / Status / Discord",
       "links": [
@@ -1623,17 +1637,21 @@
     },
     {
       "category": "Dedicated-Server",
-      "title": "⭐ LE MOVIE",
-      "description": "720p / Dual Audio / Pop up + Redirect Free",
+      "title": "⭐ EE3 or RIPS",
+      "description": "1080p / Pop up + Redirect Free / Invite Codes: mpgh or 1hack / Requires Sign-Up",
       "links": [
         {
-          "label": "LE MOVIE",
-          "url": "https://lemovie.site/"
+          "label": "EE3",
+          "url": "https://ee3.me/"
+        },
+        {
+          "label": "RIPS",
+          "url": "https://rips.cc/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[LE MOVIE](https://lemovie.site/)** - 720p / Dual Audio / Pop up + Redirect Free"
+      "sourceLine": "⭐ **[EE3](https://ee3.me/)** or [RIPS](https://rips.cc/) - 1080p / Pop up + Redirect Free / Invite Codes: `mpgh` or `1hack` / Requires Sign-Up"
     },
     {
       "category": "Dedicated-Server",
@@ -2090,12 +2108,12 @@
         },
         {
           "label": "4K Note",
-          "url": "https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1shows-note.md"
+          "url": "https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[1Waves](http://1waves.gd/)**, [1Flex](https://www.1flex.org/) or [1Tube](https://www.1tube.org/) - 8 Sources / Popup + Redirect Free / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1shows-note.md)"
+      "sourceLine": "⭐ **[1Waves](http://1waves.gd/)**, [1Flex](https://www.1flex.org/) or [1Tube](https://www.1tube.org/) - 8 Sources / Popup + Redirect Free / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md)"
     },
     {
       "category": "Multi-Server",
@@ -2885,8 +2903,8 @@
     },
     {
       "category": "Stream Lounges",
-      "title": "⁠SPELUNKR",
-      "description": "Cable TV Style Internet Archive Stream Browser / Discord",
+      "title": "⁠SPELUNKR / Discord or ⁠BackWhenTV",
+      "description": "Cable TV Style Archive Stream Browsers",
       "links": [
         {
           "label": "⁠SPELUNKR",
@@ -2895,11 +2913,15 @@
         {
           "label": "Discord",
           "url": "https://discord.gg/QhtW9DcRR3"
+        },
+        {
+          "label": "⁠BackWhenTV",
+          "url": "https://www.backwhentv.com/tv/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[⁠SPELUNKR](https://spelunkr.tv/) - Cable TV Style Internet Archive Stream Browser / [Discord](https://discord.gg/QhtW9DcRR3)"
+      "sourceLine": "[⁠SPELUNKR](https://spelunkr.tv/) / [Discord](https://discord.gg/QhtW9DcRR3) or [⁠BackWhenTV](https://www.backwhentv.com/tv/) - Cable TV Style Archive Stream Browsers"
     },
     {
       "category": "Stream Lounges",
@@ -3724,7 +3746,7 @@
     {
       "category": "Streaming Apps",
       "title": "⭐ ⁠VyseTV",
-      "description": "Streaming App / Usenet Support / Windows, macOS, Linux / Discord",
+      "description": "Streaming App / Usenet Support / Windows, macOS, Linux / Discord / GitLab / GitHub",
       "links": [
         {
           "label": "⁠VyseTV",
@@ -3733,11 +3755,19 @@
         {
           "label": "Discord",
           "url": "https://discord.gg/bbkVHRHnRk"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/ayman707-ux/vysetv"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayman700-UX/VyseTV"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[⁠VyseTV](https://vysetv.cc/)** - Streaming App / Usenet Support / Windows, macOS, Linux / [Discord](https://discord.gg/bbkVHRHnRk)"
+      "sourceLine": "⭐ **[⁠VyseTV](https://vysetv.cc/)** - Streaming App / Usenet Support / Windows, macOS, Linux / [Discord](https://discord.gg/bbkVHRHnRk) / [GitLab](https://gitlab.com/ayman707-ux/vysetv) / [GitHub](https://github.com/ayman700-UX/VyseTV)"
     },
     {
       "category": "Streaming Apps",
