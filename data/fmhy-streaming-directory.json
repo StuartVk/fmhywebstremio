@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-01T22:42:07.461Z",
-  "entryCount": 224,
+  "fetchedAt": "2026-12-03T03:52:43.045Z",
+  "entryCount": 228,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,28 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 Atlantic or fprime",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "Atlantic",
-          "url": "https://atlantic.bz/"
-        },
-        {
-          "label": "fprime",
-          "url": "https://fprime.at/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.com/invite/rgrcFuRRS"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Atlantic](https://atlantic.bz/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/rgrcFuRRS)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 ShuttleTV, 2",
@@ -133,7 +111,7 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "🌟 Vivarium, 2",
+      "title": "🌟 Vivarium, 2 or Sinya",
       "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
@@ -145,13 +123,17 @@
           "url": "https://vivarium.cx/"
         },
         {
+          "label": "Sinya",
+          "url": "https://sinya.st/"
+        },
+        {
           "label": "Discord",
           "url": "https://discord.gg/pxVxUdFxj5"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
+      "sourceLine": "🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
     },
     {
       "category": "Stream Aggregators",
@@ -288,26 +270,34 @@
         },
         {
           "label": "BingeBox",
-          "url": "https://bingebox.ac/"
+          "url": "https://bingebox.st/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.ac/) - 4K / External Subs / Ad-Toggle"
+      "sourceLine": "🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ P-Stream Forks",
-      "description": "4K / Dual Audio / External Subs",
+      "title": "🌟 Atlantic or fprime",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "P-Stream Forks",
-          "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks"
+          "label": "Atlantic",
+          "url": "https://atlantic.bz/"
+        },
+        {
+          "label": "fprime",
+          "url": "https://fprime.at/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/rgrcFuRRS"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs"
+      "sourceLine": "🌟 **[Atlantic](https://atlantic.bz/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/rgrcFuRRS)"
     },
     {
       "category": "Stream Aggregators",
@@ -508,7 +498,7 @@
       "links": [
         {
           "label": "moanatv.",
-          "url": "https://lfmx.app/"
+          "url": "https://moanatv.lfmx.app/beta"
         },
         {
           "label": "2",
@@ -521,12 +511,12 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[moanatv.](https://lfmx.app/)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
+      "sourceLine": "⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
     },
     {
       "category": "Stream Aggregators",
       "title": "⭐ Reelix or Coreflix",
-      "description": "4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)",
+      "description": "4K / External Subs / Ad-Toggle",
       "links": [
         {
           "label": "Reelix",
@@ -539,7 +529,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle / [Discord](ttps://discord.gg/29H2dUCS8)"
+      "sourceLine": "⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -585,7 +575,21 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Sleepy",
+      "title": "⭐ P-Stream Forks",
+      "description": "4K / Dual Audio / External Subs",
+      "links": [
+        {
+          "label": "P-Stream Forks",
+          "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Sleepy",
       "description": "4K / External Subs / Pop up + Redirect Free / Discord",
       "links": [
         {
@@ -599,7 +603,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Sleepy](https://sleepy.lat/) - 4K / External Subs / Pop up + Redirect Free / [Discord](https://discord.gg/uqHZy7NPRt)"
+      "sourceLine": "⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free / [Discord](https://discord.gg/uqHZy7NPRt)"
     },
     {
       "category": "Stream Aggregators",
@@ -622,7 +626,7 @@
     {
       "category": "Stream Aggregators",
       "title": "Bingr",
-      "description": "1080p / Dual Audio / External Subs / Ad-Toggle / Discord",
+      "description": "4k / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
           "label": "Bingr",
@@ -635,7 +639,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Bingr](https://bingr.st/home) - 1080p / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/Dxq6bFv4FP)"
+      "sourceLine": "[Bingr](https://bingr.st/home) - 4k / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/Dxq6bFv4FP)"
     },
     {
       "category": "Stream Aggregators",
@@ -851,6 +855,24 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "Daoban",
+      "description": "4K / Dual Audio / External Subtitles / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Daoban",
+          "url": "https://daoban.lol/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/BGDypgnpUm"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Daoban](https://daoban.lol/) - 4K / Dual Audio / External Subtitles / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "Plyx",
       "description": "1080p / Dual Audio / External Subs",
       "links": [
@@ -916,6 +938,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[4Movie](https://4movie.in/) - 1080p / Dual Audio / Ad-Toggle / External Subs / [Discord](https://discord.gg/vS8uWRhHn)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Shrooms",
+      "description": "4K / External Subtitles / Popup + Redirect Free",
+      "links": [
+        {
+          "label": "Shrooms",
+          "url": "https://shrooms.llc/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Shrooms](https://shrooms.llc/) - 4K / External Subtitles / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -986,7 +1022,7 @@
       "links": [
         {
           "label": "GreyBox",
-          "url": "https://greyboxtv.duckdns.org"
+          "url": "https://www.greyboxtv.stream"
         },
         {
           "label": "Discord",
@@ -995,7 +1031,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[GreyBox](https://greyboxtv.duckdns.org) - 1080p / Dual Audio / Popup + Redirect Free / [Discord](https://discord.gg/avY9fYm9TA)"
+      "sourceLine": "[GreyBox](https://www.greyboxtv.stream) - 1080p / Dual Audio / Popup + Redirect Free / [Discord](https://discord.gg/avY9fYm9TA)"
     },
     {
       "category": "Stream Aggregators",
@@ -1227,17 +1263,17 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "3eyedraven",
-      "description": "1080p / Ad-Toggle",
+      "title": "SubZero",
+      "description": "4K / Dual Audio / Popup + Redirect Free",
       "links": [
         {
-          "label": "3eyedraven",
-          "url": "https://3eyedraven.watch/"
+          "label": "SubZero",
+          "url": "https://subzero.pw/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[3eyedraven](https://3eyedraven.watch/) - 1080p / Ad-Toggle"
+      "sourceLine": "[SubZero](https://subzero.pw/) - 4K / Dual Audio / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1256,6 +1292,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Mapple](https://mapple.fun/) - 4K / External Subs / [Telegram](https://t.me/mapple_tv)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "3eyedraven",
+      "description": "1080p / Ad-Toggle",
+      "links": [
+        {
+          "label": "3eyedraven",
+          "url": "https://3eyedraven.watch/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[3eyedraven](https://3eyedraven.watch/) - 1080p / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -1332,7 +1382,7 @@
       "links": [
         {
           "label": "frameXTV",
-          "url": "https://framextv.cc/"
+          "url": "https://framextv.fun/"
         },
         {
           "label": "Discord",
@@ -1341,7 +1391,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[frameXTV](https://framextv.cc/) - 4K / External Subs / [Discord](https://discord.gg/vPCHZ6PgRX)"
+      "sourceLine": "[frameXTV](https://framextv.fun/) - 4K / External Subs / [Discord](https://discord.gg/vPCHZ6PgRX)"
     },
     {
       "category": "Stream Aggregators",
@@ -2316,6 +2366,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Cineshine](https://cineshine.org/) - 38 Sources / Pop up + Redirect Free"
+    },
+    {
+      "category": "Multi-Server",
+      "title": "VylaTube",
+      "description": "66 Sources / Popup + Redirect Free",
+      "links": [
+        {
+          "label": "VylaTube",
+          "url": "https://yt.vyla.cc/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[VylaTube](https://yt.vyla.cc/) - 66 Sources / Popup + Redirect Free"
     },
     {
       "category": "Multi-Server",
