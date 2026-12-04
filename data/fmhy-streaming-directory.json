@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-03T03:52:43.045Z",
-  "entryCount": 228,
+  "fetchedAt": "2026-12-04T05:15:49.635Z",
+  "entryCount": 227,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,28 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 ShuttleTV, 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "ShuttleTV",
-          "url": "https://shuttletv.pk/"
-        },
-        {
-          "label": "2",
-          "url": "https://shuttletv.me/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/wsPmVB7ZJZ"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 SweetFox, 2 or 111flix",
@@ -301,21 +279,25 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ MeowTV or FlickyStream",
-      "description": "1080p / Dual Audio / External Subs / Ad-Toggle",
+      "title": "🌟 ShuttleTV, 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "MeowTV",
-          "url": "https://meowtv.ru/"
+          "label": "ShuttleTV",
+          "url": "https://shuttletv.pk/"
         },
         {
-          "label": "FlickyStream",
-          "url": "https://flickystream.mov/"
+          "label": "2",
+          "url": "https://shuttletv.me/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/wsPmVB7ZJZ"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 1080p / Dual Audio / External Subs / Ad-Toggle"
+      "sourceLine": "🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)"
     },
     {
       "category": "Stream Aggregators",
@@ -412,7 +394,7 @@
     {
       "category": "Stream Aggregators",
       "title": "⭐ BingeBang",
-      "description": "4K / External Subs / Popup + Redirect Free / Status / Discord",
+      "description": "4K / External Subs / Ad-Toggle / Status / Discord",
       "links": [
         {
           "label": "BingeBang",
@@ -429,7 +411,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Popup + Redirect Free / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
+      "sourceLine": "⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
     },
     {
       "category": "Stream Aggregators",
@@ -607,6 +589,24 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ MeowTV or FlickyStream",
+      "description": "1080p / Dual Audio / External Subs / Ad-Toggle",
+      "links": [
+        {
+          "label": "MeowTV",
+          "url": "https://meowtv.ru/"
+        },
+        {
+          "label": "FlickyStream",
+          "url": "https://flickystream.mov/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 1080p / Dual Audio / External Subs / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "Lightflix or Afterdusk",
       "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
@@ -625,12 +625,16 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Bingr",
+      "title": "Bingr or SnugTV",
       "description": "4k / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
           "label": "Bingr",
           "url": "https://bingr.st/home"
+        },
+        {
+          "label": "SnugTV",
+          "url": "https://snugtv.one/"
         },
         {
           "label": "Discord",
@@ -639,7 +643,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Bingr](https://bingr.st/home) - 4k / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/Dxq6bFv4FP)"
+      "sourceLine": "[Bingr](https://bingr.st/home) or [SnugTV](https://snugtv.one/) - 4k / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/Dxq6bFv4FP)"
     },
     {
       "category": "Stream Aggregators",
@@ -1268,12 +1272,12 @@
       "links": [
         {
           "label": "SubZero",
-          "url": "https://subzero.pw/"
+          "url": "https://subzero.pw/home"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[SubZero](https://subzero.pw/) - 4K / Dual Audio / Popup + Redirect Free"
+      "sourceLine": "[SubZero](https://subzero.pw/home) - 4K / Dual Audio / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -3866,20 +3870,24 @@
     {
       "category": "Streaming Apps",
       "title": "⁠SkyStream",
-      "description": "Streaming App / Extension-Based / Windows, macOS, Linux / Discord",
+      "description": "Streaming App / Extension-Based / Windows, macOS, Linux / Discord / GitHub",
       "links": [
         {
           "label": "⁠SkyStream",
-          "url": "https://github.com/akashdh11/skystream"
+          "url": "https://skystream.site/"
         },
         {
           "label": "Discord",
           "url": "https://discord.gg/73XGA8Mxn9"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/akashdh11/skystream"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[⁠SkyStream](https://github.com/akashdh11/skystream) - Streaming App / Extension-Based / Windows, macOS, Linux / [Discord](https://discord.gg/73XGA8Mxn9)"
+      "sourceLine": "[⁠SkyStream](https://skystream.site/) - Streaming App / Extension-Based / Windows, macOS, Linux / [Discord](https://discord.gg/73XGA8Mxn9) / [GitHub](https://github.com/akashdh11/skystream)"
     },
     {
       "category": "Streaming Apps",
@@ -3961,20 +3969,6 @@
     },
     {
       "category": "Streaming Apps",
-      "title": "⁠Auva",
-      "description": "Streaming App / Windows",
-      "links": [
-        {
-          "label": "⁠Auva",
-          "url": "https://gitlab.com/auva-app/Auva"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[⁠Auva](https://gitlab.com/auva-app/Auva) - Streaming App / Windows"
-    },
-    {
-      "category": "Streaming Apps",
       "title": "⁠WatchWave",
       "description": "Streaming App / Download in Top Right / Windows",
       "links": [
@@ -3990,16 +3984,20 @@
     {
       "category": "Streaming Apps",
       "title": "⁠AIOStreams",
-      "description": "Streaming App / Debrid or Usenet Required / Windows, macOS, Linux",
+      "description": "Streaming App / Debrid or Usenet Required / Windows, macOS, Linux / GitHub",
       "links": [
         {
           "label": "⁠AIOStreams",
           "url": "https://aiostreams.org/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Viren070/AIOStreams"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[⁠AIOStreams](https://aiostreams.org/) - Streaming App / Debrid or Usenet Required / Windows, macOS, Linux"
+      "sourceLine": "[⁠AIOStreams](https://aiostreams.org/) - Streaming App / Debrid or Usenet Required / Windows, macOS, Linux / [GitHub](https://github.com/Viren070/AIOStreams)"
     },
     {
       "category": "Streaming Apps",
