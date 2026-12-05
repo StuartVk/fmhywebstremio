@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-04T05:15:49.635Z",
-  "entryCount": 227,
+  "fetchedAt": "2026-12-05T13:24:18.404Z",
+  "entryCount": 228,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -19,60 +19,12 @@
   "entries": [
     {
       "category": "Stream Aggregators",
-      "title": "🌟 SweetFox, 2 or 111flix",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "SweetFox",
-          "url": "https://sweetfox.st/"
-        },
-        {
-          "label": "2",
-          "url": "http://sweetfox.app/"
-        },
-        {
-          "label": "111flix",
-          "url": "https://111flix.net/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[SweetFox](https://sweetfox.st/)**, [2](http://sweetfox.app/) or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 FlyStream, 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Subreddit / Discord",
-      "links": [
-        {
-          "label": "FlyStream",
-          "url": "https://flystream.net/"
-        },
-        {
-          "label": "2",
-          "url": "https://flystream.pk/"
-        },
-        {
-          "label": "Subreddit",
-          "url": "https://www.reddit.com/r/FlyStream/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/flystream"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[FlyStream](https://flystream.net/)**, [2](https://flystream.pk/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "🌟 CineLite",
       "description": "4K / Dual Audio / Ad-Toggle / Status / Discord",
       "links": [
         {
           "label": "CineLite",
-          "url": "https://cinelite.xyz/"
+          "url": "https://cinelite.st/"
         },
         {
           "label": "Status",
@@ -85,7 +37,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[CineLite](https://cinelite.xyz/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/x8EZ4mpdCA)"
+      "sourceLine": "🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/x8EZ4mpdCA)"
     },
     {
       "category": "Stream Aggregators",
@@ -301,59 +253,51 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Flixer, 2 or Hexa",
-      "description": "1080p / Ad-Toggle",
+      "title": "🌟 SweetFox, 2 or 111flix",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
-          "label": "Flixer",
-          "url": "https://flixer.gd"
+          "label": "SweetFox",
+          "url": "https://sweetfox.st/"
         },
         {
           "label": "2",
-          "url": "https://flixer.cx/"
+          "url": "http://sweetfox.app/"
         },
         {
-          "label": "Hexa",
-          "url": "https://hexa.su/"
+          "label": "111flix",
+          "url": "https://111flix.net/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.cx/) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
+      "sourceLine": "🌟 **[SweetFox](https://sweetfox.st/)**, [2](http://sweetfox.app/) or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Ghostflix, 2, 3",
-      "description": "1080p / Dual Audio / External Subs / Ad-Toggle / Status / Invite / Telegram",
+      "title": "🌟 FlyStream, 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Subreddit / Discord",
       "links": [
         {
-          "label": "Ghostflix",
-          "url": "https://ghostflix.st/"
+          "label": "FlyStream",
+          "url": "https://flystream.net/"
         },
         {
           "label": "2",
-          "url": "https://redflix.st/"
+          "url": "https://flystream.pk/"
         },
         {
-          "label": "3",
-          "url": "https://redflix.ac/"
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/FlyStream/"
         },
         {
-          "label": "Status",
-          "url": "https://redflix.fans/"
-        },
-        {
-          "label": "Invite",
-          "url": "https://discord.gg/wp5SkSWHW5"
-        },
-        {
-          "label": "Telegram",
-          "url": "https://t.me/multichannelofficial"
+          "label": "Discord",
+          "url": "https://discord.gg/flystream"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.st/), [3](https://redflix.ac/) - 1080p / Dual Audio / External Subs / Ad-Toggle / [Status](https://redflix.fans/) / [Invite](https://discord.gg/wp5SkSWHW5) / [Telegram](https://t.me/multichannelofficial)"
+      "sourceLine": "🌟 **[FlyStream](https://flystream.net/)**, [2](https://flystream.pk/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
     },
     {
       "category": "Stream Aggregators",
@@ -516,7 +460,7 @@
     {
       "category": "Stream Aggregators",
       "title": "⭐ Rive, 2, 3, 4 or CorsFlix, 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status / Discord",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status",
       "links": [
         {
           "label": "Rive",
@@ -545,15 +489,11 @@
         {
           "label": "Status",
           "url": "https://rentry.co/rivestream"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/6xJmJja8fV"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream) / [Discord](https://discord.gg/6xJmJja8fV)"
+      "sourceLine": "⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream)"
     },
     {
       "category": "Stream Aggregators",
@@ -604,6 +544,62 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 1080p / Dual Audio / External Subs / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Flixer, 2 or Hexa",
+      "description": "1080p / Ad-Toggle",
+      "links": [
+        {
+          "label": "Flixer",
+          "url": "https://flixer.gd"
+        },
+        {
+          "label": "2",
+          "url": "https://flixer.cx/"
+        },
+        {
+          "label": "Hexa",
+          "url": "https://hexa.su/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.cx/) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Ghostflix, 2, 3",
+      "description": "1080p / Dual Audio / External Subs / Ad-Toggle / Status / Invite / Telegram",
+      "links": [
+        {
+          "label": "Ghostflix",
+          "url": "https://ghostflix.st/"
+        },
+        {
+          "label": "2",
+          "url": "https://redflix.st/"
+        },
+        {
+          "label": "3",
+          "url": "https://redflix.ac/"
+        },
+        {
+          "label": "Status",
+          "url": "https://redflix.fans/"
+        },
+        {
+          "label": "Invite",
+          "url": "https://discord.gg/wp5SkSWHW5"
+        },
+        {
+          "label": "Telegram",
+          "url": "https://t.me/multichannelofficial"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.st/), [3](https://redflix.ac/) - 1080p / Dual Audio / External Subs / Ad-Toggle / [Status](https://redflix.fans/) / [Invite](https://discord.gg/wp5SkSWHW5) / [Telegram](https://t.me/multichannelofficial)"
     },
     {
       "category": "Stream Aggregators",
@@ -838,7 +834,7 @@
     {
       "category": "Stream Aggregators",
       "title": "TaroFlix or Cinetaro",
-      "description": "4K / Dual Audio / Ad-Toggle / Discord",
+      "description": "4K / Dual Audio / Ad-Toggle",
       "links": [
         {
           "label": "TaroFlix",
@@ -847,15 +843,11 @@
         {
           "label": "Cinetaro",
           "url": "https://cinetaro.to/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/2UPkZwn9v"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[TaroFlix](https://taroflix.net/) or [Cinetaro](https://cinetaro.to/) - 4K / Dual Audio / Ad-Toggle / [Discord](https://discord.gg/2UPkZwn9v)"
+      "sourceLine": "[TaroFlix](https://taroflix.net/) or [Cinetaro](https://cinetaro.to/) - 4K / Dual Audio / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -888,6 +880,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "SubZero",
+      "description": "4K / Dual Audio / Popup + Redirect Free",
+      "links": [
+        {
+          "label": "SubZero",
+          "url": "https://subzero.pw/home"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[SubZero](https://subzero.pw/home) - 4K / Dual Audio / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -986,20 +992,16 @@
     {
       "category": "Stream Aggregators",
       "title": "watched",
-      "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
+      "description": "4K / Dual Audio / External Subs / Popup + Redirect Free",
       "links": [
         {
           "label": "watched",
           "url": "https://watched.cx/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/t8J7eyY2F"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[watched](https://watched.cx/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.gg/t8J7eyY2F)"
+      "sourceLine": "[watched](https://watched.cx/) - 4K / Dual Audio / External Subs / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1250,34 +1252,16 @@
     {
       "category": "Stream Aggregators",
       "title": "CineBros",
-      "description": "1080p / Dual Audio / External Subs / Popup + Redirect Free / Discord",
+      "description": "1080p / Dual Audio / External Subs / Popup + Redirect Free",
       "links": [
         {
           "label": "CineBros",
           "url": "https://cinebros.net/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/gS2Q7umyP"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[CineBros](https://cinebros.net/) - 1080p / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.gg/gS2Q7umyP)"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "SubZero",
-      "description": "4K / Dual Audio / Popup + Redirect Free",
-      "links": [
-        {
-          "label": "SubZero",
-          "url": "https://subzero.pw/home"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[SubZero](https://subzero.pw/home) - 4K / Dual Audio / Popup + Redirect Free"
+      "sourceLine": "[CineBros](https://cinebros.net/) - 1080p / Dual Audio / External Subs / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1706,6 +1690,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[EE3](https://ee3.me/)** or [RIPS](https://rips.cc/) - 1080p / Pop up + Redirect Free / Invite Codes: `mpgh` or `1hack` / Requires Sign-Up"
+    },
+    {
+      "category": "Dedicated-Server",
+      "title": "⭐ Bikiniflix",
+      "description": "1080p / Dual Audio / External Subtitles / Popup + Redirect Free",
+      "links": [
+        {
+          "label": "Bikiniflix",
+          "url": "https://bikiniflix.xyz/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Bikiniflix](https://bikiniflix.xyz/)** - 1080p / Dual Audio / External Subtitles / Popup + Redirect Free"
     },
     {
       "category": "Dedicated-Server",
@@ -2145,7 +2143,7 @@
     },
     {
       "category": "Multi-Server",
-      "title": "⭐ 1Waves, 1Flex or 1Tube",
+      "title": "⭐ 1Waves, 1Flow or 1Tube",
       "description": "8 Sources / Popup + Redirect Free / 4K Note",
       "links": [
         {
@@ -2153,8 +2151,8 @@
           "url": "http://1waves.gd/"
         },
         {
-          "label": "1Flex",
-          "url": "https://www.1flex.org/"
+          "label": "1Flow",
+          "url": "http://1flow.st"
         },
         {
           "label": "1Tube",
@@ -2167,7 +2165,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[1Waves](http://1waves.gd/)**, [1Flex](https://www.1flex.org/) or [1Tube](https://www.1tube.org/) - 8 Sources / Popup + Redirect Free / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md)"
+      "sourceLine": "⭐ **[1Waves](http://1waves.gd/)**, [1Flow](http://1flow.st) or [1Tube](https://www.1tube.org/) - 8 Sources / Popup + Redirect Free / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md)"
     },
     {
       "category": "Multi-Server",
@@ -2373,6 +2371,20 @@
     },
     {
       "category": "Multi-Server",
+      "title": "Heartive",
+      "description": "12 Sources / Popup + Redirect Free",
+      "links": [
+        {
+          "label": "Heartive",
+          "url": "https://heartivewatch.pages.dev/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Heartive](https://heartivewatch.pages.dev/) - 12 Sources / Popup + Redirect Free"
+    },
+    {
+      "category": "Multi-Server",
       "title": "VylaTube",
       "description": "66 Sources / Popup + Redirect Free",
       "links": [
@@ -2444,20 +2456,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Youflex](https://youflex.top/) - 30 Sources / Popup + Redirect Free"
-    },
-    {
-      "category": "Multi-Server",
-      "title": "Heartive",
-      "description": "12 Sources / Popup + Redirect Free",
-      "links": [
-        {
-          "label": "Heartive",
-          "url": "https://heartivewatch.pages.dev/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Heartive](https://heartivewatch.pages.dev/) - 12 Sources / Popup + Redirect Free"
     },
     {
       "category": "Multi-Server",
