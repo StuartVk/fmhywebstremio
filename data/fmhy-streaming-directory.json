@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-05T13:24:18.404Z",
-  "entryCount": 228,
+  "fetchedAt": "2026-12-06T13:33:38.278Z",
+  "entryCount": 229,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,28 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 CineLite",
-      "description": "4K / Dual Audio / Ad-Toggle / Status / Discord",
-      "links": [
-        {
-          "label": "CineLite",
-          "url": "https://cinelite.st/"
-        },
-        {
-          "label": "Status",
-          "url": "https://rentry.co/cinelite"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/x8EZ4mpdCA"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/x8EZ4mpdCA)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 Vivarium, 2 or Sinya",
@@ -301,21 +279,25 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ dulo",
-      "description": "4K / External Subs / Ad-Toggle / Discord",
+      "title": "🌟 CineLite",
+      "description": "4K / Dual Audio / Ad-Toggle / Status / Discord",
       "links": [
         {
-          "label": "dulo",
-          "url": "https://dulo.mov/"
+          "label": "CineLite",
+          "url": "https://cinelite.st/"
+        },
+        {
+          "label": "Status",
+          "url": "https://rentry.co/cinelite"
         },
         {
           "label": "Discord",
-          "url": "https://discord.gg/kSsqjhE2Sp"
+          "url": "https://discord.gg/x8EZ4mpdCA"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[dulo](https://dulo.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)"
+      "sourceLine": "🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/x8EZ4mpdCA)"
     },
     {
       "category": "Stream Aggregators",
@@ -603,6 +585,24 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ dulo",
+      "description": "4K / External Subs / Ad-Toggle / Discord",
+      "links": [
+        {
+          "label": "dulo",
+          "url": "https://dulo.mov/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/kSsqjhE2Sp"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[dulo](https://dulo.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "Lightflix or Afterdusk",
       "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
@@ -833,6 +833,24 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "RIVO",
+      "description": "1080p / Dual Audio / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "RIVO",
+          "url": "https://rivo.st/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/jKRZrTTWd4"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[RIVO](https://rivo.st/) - 1080p / Dual Audio / Popup + Redirect Free / [Discord](https://discord.gg/jKRZrTTWd4)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "TaroFlix or Cinetaro",
       "description": "4K / Dual Audio / Ad-Toggle",
       "links": [
@@ -1002,24 +1020,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[watched](https://watched.cx/) - 4K / Dual Audio / External Subs / Popup + Redirect Free"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "RIVO",
-      "description": "1080p / Dual Audio / Popup + Redirect Free / Discord",
-      "links": [
-        {
-          "label": "RIVO",
-          "url": "https://rivo.st/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/jKRZrTTWd4"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[RIVO](https://rivo.st/) - 1080p / Dual Audio / Popup + Redirect Free / [Discord](https://discord.gg/jKRZrTTWd4)"
     },
     {
       "category": "Stream Aggregators",
@@ -1383,6 +1383,20 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "Nocturne",
+      "description": "1080p / Popup + Redirect Free",
+      "links": [
+        {
+          "label": "Nocturne",
+          "url": "https://nocturne.rip/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Nocturne](https://nocturne.rip/) - 1080p / Popup + Redirect Free"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "NetPlay or Cinelove",
       "description": "1080p / External Subs / Discord",
       "links": [
@@ -1645,6 +1659,20 @@
     },
     {
       "category": "Dedicated-Server",
+      "title": "⭐ Bikiniflix",
+      "description": "4K / Dual Audio / External Subtitles",
+      "links": [
+        {
+          "label": "Bikiniflix",
+          "url": "https://bikiniflix.xyz/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Bikiniflix](https://bikiniflix.xyz/)** - 4K / Dual Audio / External Subtitles"
+    },
+    {
+      "category": "Dedicated-Server",
       "title": "⭐ NEPU, 2, 3",
       "description": "4K / Status / Discord",
       "links": [
@@ -1690,20 +1718,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[EE3](https://ee3.me/)** or [RIPS](https://rips.cc/) - 1080p / Pop up + Redirect Free / Invite Codes: `mpgh` or `1hack` / Requires Sign-Up"
-    },
-    {
-      "category": "Dedicated-Server",
-      "title": "⭐ Bikiniflix",
-      "description": "1080p / Dual Audio / External Subtitles / Popup + Redirect Free",
-      "links": [
-        {
-          "label": "Bikiniflix",
-          "url": "https://bikiniflix.xyz/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Bikiniflix](https://bikiniflix.xyz/)** - 1080p / Dual Audio / External Subtitles / Popup + Redirect Free"
     },
     {
       "category": "Dedicated-Server",
@@ -1768,6 +1782,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[ShowBox](https://www.showbox.media/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / Use [Throwaway Gmail](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools/#wiki_.25B7_temp_mail)"
+    },
+    {
+      "category": "Dedicated-Server",
+      "title": "AZMovies",
+      "description": "1080p / External Subs",
+      "links": [
+        {
+          "label": "AZMovies",
+          "url": "https://azmovies.to/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[AZMovies](https://azmovies.to/) - 1080p / External Subs"
     },
     {
       "category": "Dedicated-Server",
@@ -1860,20 +1888,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[OnionPlay](https://onionplay.ae/) - 1080p / Switch to Dedicated First Player / [Discord](https://discord.com/invite/RjJgF755Pa)"
-    },
-    {
-      "category": "Dedicated-Server",
-      "title": "AZMovies",
-      "description": "720p / External Subs / Some 3rd Party Hosts",
-      "links": [
-        {
-          "label": "AZMovies",
-          "url": "https://azmovies.to/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[AZMovies](https://azmovies.to/) - 720p / External Subs / Some 3rd Party Hosts"
     },
     {
       "category": "Dedicated-Server",
