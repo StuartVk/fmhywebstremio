@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-06T13:33:38.278Z",
+  "fetchedAt": "2026-12-07T15:27:42.294Z",
   "entryCount": 229,
   "categories": [
     "Stream Aggregators",
@@ -17,32 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 Vivarium, 2 or Sinya",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "Vivarium",
-          "url": "https://vivarium.st/"
-        },
-        {
-          "label": "2",
-          "url": "https://vivarium.cx/"
-        },
-        {
-          "label": "Sinya",
-          "url": "https://sinya.st/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/pxVxUdFxj5"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 ArrowTV, 2 or Cinezo, 2",
@@ -301,21 +275,29 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Spacedom",
-      "description": "4K / Dual Audio / Popup + Redirect Free / Discord",
+      "title": "🌟 Vivarium, 2 or Sinya",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "Spacedom",
-          "url": "https://spacedom.live/"
+          "label": "Vivarium",
+          "url": "https://vivarium.st/"
+        },
+        {
+          "label": "2",
+          "url": "https://vivarium.cx/"
+        },
+        {
+          "label": "Sinya",
+          "url": "https://sinya.st/"
         },
         {
           "label": "Discord",
-          "url": "https://discord.com/invite/6NU9thcPYs"
+          "url": "https://discord.gg/pxVxUdFxj5"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)** - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
+      "sourceLine": "🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
     },
     {
       "category": "Stream Aggregators",
@@ -529,16 +511,12 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Flixer, 2 or Hexa",
+      "title": "⭐ Flixer or Hexa",
       "description": "1080p / Ad-Toggle",
       "links": [
         {
           "label": "Flixer",
           "url": "https://flixer.gd"
-        },
-        {
-          "label": "2",
-          "url": "https://flixer.cx/"
         },
         {
           "label": "Hexa",
@@ -547,7 +525,25 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.cx/) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
+      "sourceLine": "⭐ **[Flixer](https://flixer.gd)** or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Nexa",
+      "description": "4K / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Nexa",
+          "url": "https://nexa.mov/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/Yb6vu9xxUR"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)"
     },
     {
       "category": "Stream Aggregators",
@@ -600,6 +596,24 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[dulo](https://dulo.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Spacedom",
+      "description": "4K / Dual Audio / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Spacedom",
+          "url": "https://spacedom.live/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/6NU9thcPYs"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)** - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
     },
     {
       "category": "Stream Aggregators",
@@ -815,6 +829,24 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "Daoban",
+      "description": "4K / Dual Audio / External Subtitles / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Daoban",
+          "url": "https://daoban.lol/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/BGDypgnpUm"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Daoban](https://daoban.lol/) - 4K / Dual Audio / External Subtitles / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "Cinema (BZ)",
       "description": "1080p / Dual Audio / Ad-Toggle / Telegram",
       "links": [
@@ -869,24 +901,6 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Daoban",
-      "description": "4K / Dual Audio / External Subtitles / Popup + Redirect Free / Discord",
-      "links": [
-        {
-          "label": "Daoban",
-          "url": "https://daoban.lol/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.com/invite/BGDypgnpUm"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Daoban](https://daoban.lol/) - 4K / Dual Audio / External Subtitles / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "Plyx",
       "description": "1080p / Dual Audio / External Subs",
       "links": [
@@ -933,24 +947,6 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Nexa",
-      "description": "4K / Popup + Redirect Free / Discord",
-      "links": [
-        {
-          "label": "Nexa",
-          "url": "https://nexa.mov/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.com/invite/Yb6vu9xxUR"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Nexa](https://nexa.mov/) - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "4Movie",
       "description": "1080p / Dual Audio / Ad-Toggle / External Subs / Discord",
       "links": [
@@ -983,29 +979,17 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Freekz or ZXCSTREAM",
-      "description": "4K / External Subs / Popup + Redirect Free / Telegram / Discord",
+      "title": "ZXCSTREAM",
+      "description": "4K / External Subs / Popup + Redirect Free",
       "links": [
-        {
-          "label": "Freekz",
-          "url": "https://freekz.to/"
-        },
         {
           "label": "ZXCSTREAM",
           "url": "https://zxcstream.com/"
-        },
-        {
-          "label": "Telegram",
-          "url": "https://t.me/+AZZmZ7-_SFsxM2M9"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/6ZXNmPedkG"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Freekz](https://freekz.to/) or [ZXCSTREAM](https://zxcstream.com/) - 4K / External Subs / Popup + Redirect Free / [Telegram](https://t.me/+AZZmZ7-_SFsxM2M9) / [Discord](https://discord.gg/6ZXNmPedkG)"
+      "sourceLine": "[ZXCSTREAM](https://zxcstream.com/) - 4K / External Subs / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1646,7 +1630,7 @@
     {
       "category": "Dedicated-Server",
       "title": "⭐ LE MOVIE",
-      "description": "4K / Dual Audio / Pop up + Redirect Free",
+      "description": "4K / Dual Audio / Ad-Toggle",
       "links": [
         {
           "label": "LE MOVIE",
@@ -1655,7 +1639,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[LE MOVIE](https://lemovie.site/)** - 4K / Dual Audio / Pop up + Redirect Free"
+      "sourceLine": "⭐ **[LE MOVIE](https://lemovie.site/)** - 4K / Dual Audio / Ad-Toggle"
     },
     {
       "category": "Dedicated-Server",
