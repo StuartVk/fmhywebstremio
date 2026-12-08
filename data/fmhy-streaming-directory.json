@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-07T15:27:42.294Z",
-  "entryCount": 229,
+  "fetchedAt": "2026-12-08T15:32:20.399Z",
+  "entryCount": 228,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,32 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 ArrowTV, 2 or Cinezo, 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "ArrowTV",
-          "url": "https://arrowtv.net/"
-        },
-        {
-          "label": "2",
-          "url": "https://arrowtv.st/"
-        },
-        {
-          "label": "Cinezo",
-          "url": "https://www.cinezo.st/"
-        },
-        {
-          "label": "2",
-          "url": "https://www.flikhub.net/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 Cinejoy",
@@ -91,19 +65,15 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "🌟 7Movies, 2, 3",
+      "title": "🌟 7Movies, 2",
       "description": "4K / Dual Audio / External Subs / Ad-Toggle / Mirrors / Discord / Telegram",
       "links": [
         {
           "label": "7Movies",
-          "url": "https://7movies.ws/"
+          "url": "https://7movies.mn/"
         },
         {
           "label": "2",
-          "url": "https://7movies.ac/"
-        },
-        {
-          "label": "3",
           "url": "https://7shows.st/"
         },
         {
@@ -121,7 +91,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[7Movies](https://7movies.ws/)**, [2](https://7movies.ac/), [3](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7domains.fans/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
+      "sourceLine": "🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7domains.fans/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
     },
     {
       "category": "Stream Aggregators",
@@ -301,25 +271,29 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ BingeBang",
-      "description": "4K / External Subs / Ad-Toggle / Status / Discord",
+      "title": "🌟 ArrowTV, 2 or Cinezo, 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
-          "label": "BingeBang",
-          "url": "https://bingebang.sx/"
+          "label": "ArrowTV",
+          "url": "https://arrowtv.net/"
         },
         {
-          "label": "Status",
-          "url": "https://bingebang.club/"
+          "label": "2",
+          "url": "https://arrowtv.st/"
         },
         {
-          "label": "Discord",
-          "url": "https://discord.com/invite/v3EmsANYNM"
+          "label": "Cinezo",
+          "url": "https://www.cinezo.st/"
+        },
+        {
+          "label": "2",
+          "url": "https://www.flikhub.net/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
+      "sourceLine": "🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -548,7 +522,7 @@
     {
       "category": "Stream Aggregators",
       "title": "⭐ Ghostflix, 2, 3",
-      "description": "1080p / Dual Audio / External Subs / Ad-Toggle / Status / Invite / Telegram",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status, 2 / Invite / Telegram",
       "links": [
         {
           "label": "Ghostflix",
@@ -564,6 +538,10 @@
         },
         {
           "label": "Status",
+          "url": "https://ghostflix.top/"
+        },
+        {
+          "label": "2",
           "url": "https://redflix.fans/"
         },
         {
@@ -577,7 +555,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.st/), [3](https://redflix.ac/) - 1080p / Dual Audio / External Subs / Ad-Toggle / [Status](https://redflix.fans/) / [Invite](https://discord.gg/wp5SkSWHW5) / [Telegram](https://t.me/multichannelofficial)"
+      "sourceLine": "⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.st/), [3](https://redflix.ac/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/) / [Invite](https://discord.gg/wp5SkSWHW5) / [Telegram](https://t.me/multichannelofficial)"
     },
     {
       "category": "Stream Aggregators",
@@ -614,6 +592,28 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)** - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ BingeBang",
+      "description": "4K / External Subs / Ad-Toggle / Status / Discord",
+      "links": [
+        {
+          "label": "BingeBang",
+          "url": "https://bingebang.sx/"
+        },
+        {
+          "label": "Status",
+          "url": "https://bingebang.club/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/v3EmsANYNM"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
     },
     {
       "category": "Stream Aggregators",
@@ -1390,7 +1390,7 @@
         },
         {
           "label": "Cinelove",
-          "url": "https://cinelove.live/"
+          "url": "https://cinelove.top/"
         },
         {
           "label": "Discord",
@@ -1399,7 +1399,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[NetPlay](https://netplayz.icu/) or [Cinelove](https://cinelove.live/) - 1080p / External Subs / [Discord](https://discord.gg/NCH4rzxJ36)"
+      "sourceLine": "[NetPlay](https://netplayz.icu/) or [Cinelove](https://cinelove.top/) - 1080p / External Subs / [Discord](https://discord.gg/NCH4rzxJ36)"
     },
     {
       "category": "Stream Aggregators",
@@ -1454,20 +1454,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Youplex](https://youplex.site/) - 1080p / Dual Audio / [Discord](https://discord.com/invite/5eWu9Vz6tQ)"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "All About Movies",
-      "description": "1080p",
-      "links": [
-        {
-          "label": "All About Movies",
-          "url": "https://allaboutmovies.pages.dev/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[All About Movies](https://allaboutmovies.pages.dev/) - 1080p"
     },
     {
       "category": "P-Stream Forks",
