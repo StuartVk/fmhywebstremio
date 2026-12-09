@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-08T15:32:20.399Z",
+  "fetchedAt": "2026-12-09T17:56:44.593Z",
   "entryCount": 228,
   "categories": [
     "Stream Aggregators",
@@ -17,20 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 Cinejoy",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "Cinejoy",
-          "url": "https://cinejoy.pk/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 Movy or Racz",
@@ -297,29 +283,17 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Chillflix, Toflix or Vuflix",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
+      "title": "🌟 Cinejoy",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
-          "label": "Chillflix",
-          "url": "https://chillflix.lol/"
-        },
-        {
-          "label": "Toflix",
-          "url": "https://toflix.co/"
-        },
-        {
-          "label": "Vuflix",
-          "url": "https://vuflix.co/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/6r5KTZgqXV"
+          "label": "Cinejoy",
+          "url": "https://cinejoy.pk/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)"
+      "sourceLine": "🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -358,7 +332,7 @@
     {
       "category": "Stream Aggregators",
       "title": "⭐ moanatv., 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status / Discord",
       "links": [
         {
           "label": "moanatv.",
@@ -369,13 +343,17 @@
           "url": "https://moanatv.live/"
         },
         {
+          "label": "Status",
+          "url": "https://rentry.co/moanatv"
+        },
+        {
           "label": "Discord",
           "url": "https://discord.gg/7CBgYwN82F"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/7CBgYwN82F)"
+      "sourceLine": "⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)"
     },
     {
       "category": "Stream Aggregators",
@@ -614,6 +592,32 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Chillflix, Toflix or Vuflix",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
+      "links": [
+        {
+          "label": "Chillflix",
+          "url": "https://chillflix.lol/"
+        },
+        {
+          "label": "Toflix",
+          "url": "https://toflix.co/"
+        },
+        {
+          "label": "Vuflix",
+          "url": "https://vuflix.co/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/6r5KTZgqXV"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Chillflix](https://chillflix.lol/)**, [Toflix](https://toflix.co/) or [Vuflix](https://vuflix.co/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/6r5KTZgqXV)"
     },
     {
       "category": "Stream Aggregators",
