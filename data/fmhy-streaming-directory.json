@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-10T19:45:14.455Z",
-  "entryCount": 229,
+  "fetchedAt": "2026-12-11T20:57:10.213Z",
+  "entryCount": 227,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,20 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 Vumeto",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "Vumeto",
-          "url": "https://vumeto.live/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 7Movies, 2",
@@ -297,29 +283,17 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ moanatv., 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status / Discord",
+      "title": "🌟 Vumeto",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
-          "label": "moanatv.",
-          "url": "https://moanatv.lfmx.app/beta"
-        },
-        {
-          "label": "2",
-          "url": "https://moanatv.live/"
-        },
-        {
-          "label": "Status",
-          "url": "https://rentry.co/moanatv"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/7CBgYwN82F"
+          "label": "Vumeto",
+          "url": "https://vumeto.live/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)"
+      "sourceLine": "🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -613,6 +587,32 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ moanatv., 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status / Discord",
+      "links": [
+        {
+          "label": "moanatv.",
+          "url": "https://moanatv.lfmx.app/beta"
+        },
+        {
+          "label": "2",
+          "url": "https://moanatv.live/"
+        },
+        {
+          "label": "Status",
+          "url": "https://rentry.co/moanatv"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/7CBgYwN82F"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[moanatv.](https://moanatv.lfmx.app/beta)**, [2](https://moanatv.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "watched",
       "description": "4K / Dual Audio / External Subs / Popup + Redirect Free",
       "links": [
@@ -716,7 +716,7 @@
       "links": [
         {
           "label": "ThugTV",
-          "url": "https://thugtv.st"
+          "url": "https://thugtv.cc"
         },
         {
           "label": "Telegram",
@@ -729,7 +729,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[ThugTV](https://thugtv.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
+      "sourceLine": "[ThugTV](https://thugtv.cc) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
     },
     {
       "category": "Stream Aggregators",
@@ -1184,20 +1184,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[VidPlay](https://vidplay.to/) - 1080p / External Subs / Popup + Redirect Free"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "PFlix",
-      "description": "1080p / Popup + Redirect Free",
-      "links": [
-        {
-          "label": "PFlix",
-          "url": "https://pflix.net/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[PFlix](https://pflix.net/) - 1080p / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -2324,7 +2310,7 @@
       "links": [
         {
           "label": "HydraHD",
-          "url": "https://hydrahd.gd/"
+          "url": "https://hydrahd.app/"
         },
         {
           "label": "2",
@@ -2341,7 +2327,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[HydraHD](https://hydrahd.gd/), [2](https://hydrahd.com/) - 13 Sources / [Status](https://hydrahd.info/) / [Telegram](https://t.me/HDHYDRAHD)"
+      "sourceLine": "[HydraHD](https://hydrahd.app/), [2](https://hydrahd.com/) - 13 Sources / [Status](https://hydrahd.info/) / [Telegram](https://t.me/HDHYDRAHD)"
     },
     {
       "category": "Multi-Server",
@@ -2760,32 +2746,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Ev01](https://ev01.ws/) - 54 Sources"
-    },
-    {
-      "category": "Multi-Server",
-      "title": "Warflix",
-      "description": "29 Sources / Mirrors / Telegram / Discord",
-      "links": [
-        {
-          "label": "Warflix",
-          "url": "https://warflix.im/"
-        },
-        {
-          "label": "Mirrors",
-          "url": "https://warflix.cv/"
-        },
-        {
-          "label": "Telegram",
-          "url": "https://t.me/addlist/khVpZrgJToIxNTJl"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/qc4jksxk7a"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Warflix](https://warflix.im/) - 29 Sources / [Mirrors](https://warflix.cv/) / [Telegram](https://t.me/addlist/khVpZrgJToIxNTJl) / [Discord](https://discord.gg/qc4jksxk7a)"
     },
     {
       "category": "Multi-Server",
