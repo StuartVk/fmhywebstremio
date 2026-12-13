@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-12T19:42:15.706Z",
+  "fetchedAt": "2026-12-13T19:08:36.040Z",
   "entryCount": 227,
   "categories": [
     "Stream Aggregators",
@@ -17,24 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 Catflix",
-      "description": "4K / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "Catflix",
-          "url": "https://catflix.mov/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/mSKTq4FnC"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 PopcornMovies or BingeBox",
@@ -297,41 +279,21 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Rive, 2, 3, 4 or CorsFlix, 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status",
+      "title": "🌟 Catflix",
+      "description": "4K / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "Rive",
-          "url": "https://www.rivestream.app/"
+          "label": "Catflix",
+          "url": "https://catflix.mov/"
         },
         {
-          "label": "2",
-          "url": "https://rivestream.st/"
-        },
-        {
-          "label": "3",
-          "url": "https://rivestream.pro/"
-        },
-        {
-          "label": "4",
-          "url": "https://rivestream.cz/"
-        },
-        {
-          "label": "CorsFlix",
-          "url": "https://watch.corsflix.net"
-        },
-        {
-          "label": "2",
-          "url": "https://watch.corsflix.dpdns.org"
-        },
-        {
-          "label": "Status",
-          "url": "https://rentry.co/rivestream"
+          "label": "Discord",
+          "url": "https://discord.gg/mSKTq4FnC"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream)"
+      "sourceLine": "🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/mSKTq4FnC)"
     },
     {
       "category": "Stream Aggregators",
@@ -610,6 +572,44 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[Reelix](https://reelix.ac/)** or [Coreflix](https://coreflix.tv/) - 4K / External Subs / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Rive, 2, 3, 4 or CorsFlix, 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status",
+      "links": [
+        {
+          "label": "Rive",
+          "url": "https://www.rivestream.app/"
+        },
+        {
+          "label": "2",
+          "url": "https://rivestream.st/"
+        },
+        {
+          "label": "3",
+          "url": "https://rivestream.pro/"
+        },
+        {
+          "label": "4",
+          "url": "https://rivestream.cz/"
+        },
+        {
+          "label": "CorsFlix",
+          "url": "https://watch.corsflix.net"
+        },
+        {
+          "label": "2",
+          "url": "https://watch.corsflix.dpdns.org"
+        },
+        {
+          "label": "Status",
+          "url": "https://rentry.co/rivestream"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Rive](https://www.rivestream.app/)**, [2](https://rivestream.st/), [3](https://rivestream.pro/), [4](https://rivestream.cz/) or [CorsFlix](https://watch.corsflix.net), [2](https://watch.corsflix.dpdns.org) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/rivestream)"
     },
     {
       "category": "Stream Aggregators",
@@ -973,9 +973,13 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Plyx",
+      "title": "Chillnight or Plyx",
       "description": "1080p / Dual Audio / External Subs",
       "links": [
+        {
+          "label": "Chillnight",
+          "url": "https://chillnight.cc/"
+        },
         {
           "label": "Plyx",
           "url": "https://plyx.cc/"
@@ -983,7 +987,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs"
+      "sourceLine": "[Chillnight](https://chillnight.cc/) or [Plyx](https://plyx.cc/) - 1080p / Dual Audio / External Subs"
     },
     {
       "category": "Stream Aggregators",
@@ -2735,17 +2739,29 @@
     },
     {
       "category": "Multi-Server",
-      "title": "Ev01",
+      "title": "Ev01, 2, 3, 4",
       "description": "54 Sources",
       "links": [
         {
           "label": "Ev01",
           "url": "https://ev01.ws/"
+        },
+        {
+          "label": "2",
+          "url": "https://bingebox24.org/"
+        },
+        {
+          "label": "3",
+          "url": "https://cine2am.org/"
+        },
+        {
+          "label": "4",
+          "url": "https://take2tv.org/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Ev01](https://ev01.ws/) - 54 Sources"
+      "sourceLine": "[Ev01](https://ev01.ws/), [2](https://bingebox24.org/), [3](https://cine2am.org/), [4](https://take2tv.org/) - 54 Sources"
     },
     {
       "category": "Multi-Server",
