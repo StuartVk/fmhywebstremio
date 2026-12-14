@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-13T19:08:36.040Z",
-  "entryCount": 227,
+  "fetchedAt": "2026-12-14T20:57:08.347Z",
+  "entryCount": 229,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,24 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 PopcornMovies or BingeBox",
-      "description": "4K / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "PopcornMovies",
-          "url": "https://popcornmovies.st/"
-        },
-        {
-          "label": "BingeBox",
-          "url": "https://bingebox.st/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 Atlantic or fprime",
@@ -262,7 +244,7 @@
         },
         {
           "label": "Mirrors",
-          "url": "https://7movies.info/"
+          "url": "https://7movies.fyi/"
         },
         {
           "label": "Discord",
@@ -275,7 +257,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.info/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
+      "sourceLine": "🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.fyi/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
     },
     {
       "category": "Stream Aggregators",
@@ -297,17 +279,21 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ P-Stream Forks",
-      "description": "4K / Dual Audio / External Subs",
+      "title": "🌟 PopcornMovies or BingeBox",
+      "description": "4K / External Subs / Ad-Toggle",
       "links": [
         {
-          "label": "P-Stream Forks",
-          "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks"
+          "label": "PopcornMovies",
+          "url": "https://popcornmovies.st/"
+        },
+        {
+          "label": "BingeBox",
+          "url": "https://bingebox.st/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs"
+      "sourceLine": "🌟 **[PopcornMovies](https://popcornmovies.st/)** or [BingeBox](https://bingebox.st/) - 4K / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -347,12 +333,20 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Flixer or Hexa",
+      "title": "⭐ Flixer, 2, 3 or Hexa",
       "description": "1080p / Ad-Toggle",
       "links": [
         {
           "label": "Flixer",
           "url": "https://flixer.gd"
+        },
+        {
+          "label": "2",
+          "url": "https://flixer.su"
+        },
+        {
+          "label": "3",
+          "url": "https://flixer.cx"
         },
         {
           "label": "Hexa",
@@ -361,7 +355,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Flixer](https://flixer.gd)** or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
+      "sourceLine": "⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.su), [3](https://flixer.cx) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -613,6 +607,20 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ P-Stream Forks",
+      "description": "4K / Dual Audio / External Subs",
+      "links": [
+        {
+          "label": "P-Stream Forks",
+          "url": "https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[P-Stream Forks](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/video#wiki_.25B7_p-stream_forks)** - 4K / Dual Audio / External Subs"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "watched",
       "description": "4K / Dual Audio / External Subs / Popup + Redirect Free",
       "links": [
@@ -748,6 +756,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Movie Night](https://movienig.ht/) - 1080p / Ad-Toggle / [Discord](https://discord.com/invite/kPJ2yJxYng)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Reelby",
+      "description": "4K / External Subs / Popup + Redirect Free",
+      "links": [
+        {
+          "label": "Reelby",
+          "url": "https://reelby.st/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Reelby](https://reelby.st/) - 4K / External Subs / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -956,20 +978,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[TaroFlix](https://taroflix.net/) or [Cinetaro](https://cinetaro.to/) - 4K / Dual Audio / Ad-Toggle"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "Reelby",
-      "description": "4K / External Subs / Popup + Redirect Free",
-      "links": [
-        {
-          "label": "Reelby",
-          "url": "https://reelby.st/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Reelby](https://reelby.st/) - 4K / External Subs / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1206,7 +1214,7 @@
     {
       "category": "Stream Aggregators",
       "title": "Willow",
-      "description": "1080p / 4K Guide",
+      "description": "1080p / 4K Guide / Discord",
       "links": [
         {
           "label": "Willow",
@@ -1215,11 +1223,15 @@
         {
           "label": "4K Guide",
           "url": "https://rentry.co/willow-guide"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/2JhNGEQdQB"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Willow](https://willowmovies.com/) - 1080p / [4K Guide](https://rentry.co/willow-guide)"
+      "sourceLine": "[Willow](https://willowmovies.com/) - 1080p / [4K Guide](https://rentry.co/willow-guide) / [Discord](https://discord.gg/2JhNGEQdQB)"
     },
     {
       "category": "Stream Aggregators",
@@ -1280,6 +1292,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[FlixHeaven](https://flixheaven.com/) - 1080p / Dual Audio / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Movi47",
+      "description": "4K / Dual Audio / Pop up + Redirect Free",
+      "links": [
+        {
+          "label": "Movi47",
+          "url": "https://movi47.site/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Movi47](https://movi47.site/) - 4K / Dual Audio / Pop up + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1725,6 +1751,20 @@
     },
     {
       "category": "Dedicated-Server",
+      "title": "⭐ TungTube",
+      "description": "4K / Dual Audio / Pop up + Redirect Free",
+      "links": [
+        {
+          "label": "TungTube",
+          "url": "https://media.tung.download/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[TungTube](https://media.tung.download/)** - 4K / Dual Audio / Pop up + Redirect Free"
+    },
+    {
+      "category": "Dedicated-Server",
       "title": "⭐ PressPlay",
       "description": "1080p / External Subs / Discord",
       "links": [
@@ -1863,17 +1903,21 @@
     },
     {
       "category": "Dedicated-Server",
-      "title": "Play4u",
+      "title": "Play4u, 2",
       "description": "1080p / Dual Audio / Popup + Redirect Free",
       "links": [
         {
           "label": "Play4u",
           "url": "https://play4u.org/"
+        },
+        {
+          "label": "2",
+          "url": "https://hdplay4u.tv/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Play4u](https://play4u.org/) - 1080p / Dual Audio / Popup + Redirect Free"
+      "sourceLine": "[Play4u](https://play4u.org/), [2](https://hdplay4u.tv/) - 1080p / Dual Audio / Popup + Redirect Free"
     },
     {
       "category": "Dedicated-Server",
@@ -2364,7 +2408,7 @@
     {
       "category": "Multi-Server",
       "title": "Heartive",
-      "description": "12 Sources / Popup + Redirect Free",
+      "description": "12 Sources / Ad-Toggle",
       "links": [
         {
           "label": "Heartive",
@@ -2373,7 +2417,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Heartive](https://heartivewatch.pages.dev/) - 12 Sources / Popup + Redirect Free"
+      "sourceLine": "[Heartive](https://heartivewatch.pages.dev/) - 12 Sources / Ad-Toggle"
     },
     {
       "category": "Multi-Server",
@@ -4014,15 +4058,11 @@
     {
       "category": "Anime Streaming Apps",
       "title": "AnymeX",
-      "description": "Anime Streaming App / Extension Guide / Windows, macOS, Linux / GitHub",
+      "description": "Anime Streaming App / Windows, macOS, Linux / GitHub",
       "links": [
         {
           "label": "AnymeX",
           "url": "https://anymex.vercel.app/"
-        },
-        {
-          "label": "Extension Guide",
-          "url": "https://wotaku.wiki/ext/mangayomi"
         },
         {
           "label": "GitHub",
@@ -4031,7 +4071,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[AnymeX](https://anymex.vercel.app/) - Anime Streaming App / [Extension Guide](https://wotaku.wiki/ext/mangayomi) / Windows, macOS, Linux / [GitHub](https://github.com/RyanYuuki/AnymeX)"
+      "sourceLine": "[AnymeX](https://anymex.vercel.app/) - Anime Streaming App / Windows, macOS, Linux / [GitHub](https://github.com/RyanYuuki/AnymeX)"
     },
     {
       "category": "Anime Streaming Apps",
