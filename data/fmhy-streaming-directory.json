@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-16T00:25:25.757Z",
-  "entryCount": 230,
+  "fetchedAt": "2026-12-16T15:25:52.043Z",
+  "entryCount": 229,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,28 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 ShuttleTV, 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "ShuttleTV",
-          "url": "https://shuttletv.pk/"
-        },
-        {
-          "label": "2",
-          "url": "https://shuttletv.me/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/wsPmVB7ZJZ"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 SweetFox, 2 or 111flix",
@@ -297,21 +275,25 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ MeowTV or FlickyStream",
-      "description": "1080p / Dual Audio / External Subs / Ad-Toggle",
+      "title": "🌟 ShuttleTV, 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "MeowTV",
-          "url": "https://meowtv.ru/"
+          "label": "ShuttleTV",
+          "url": "https://shuttletv.pk/"
         },
         {
-          "label": "FlickyStream",
-          "url": "https://flickystream.mov/"
+          "label": "2",
+          "url": "https://shuttletv.me/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/wsPmVB7ZJZ"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 1080p / Dual Audio / External Subs / Ad-Toggle"
+      "sourceLine": "🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)"
     },
     {
       "category": "Stream Aggregators",
@@ -621,6 +603,24 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ MeowTV or FlickyStream",
+      "description": "1080p / Dual Audio / External Subs / Ad-Toggle",
+      "links": [
+        {
+          "label": "MeowTV",
+          "url": "https://meowtv.ru/"
+        },
+        {
+          "label": "FlickyStream",
+          "url": "https://flickystream.mov/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 1080p / Dual Audio / External Subs / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "watched",
       "description": "4K / Dual Audio / External Subs / Popup + Redirect Free",
       "links": [
@@ -719,12 +719,16 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "ThugTV",
+      "title": "ThugTV or iMovies",
       "description": "4K / Dual Audio / Ad-Toggle / Telegram / Discord",
       "links": [
         {
           "label": "ThugTV",
           "url": "https://thugtv.cc"
+        },
+        {
+          "label": "iMovies",
+          "url": "https://imovies.st"
         },
         {
           "label": "Telegram",
@@ -737,7 +741,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[ThugTV](https://thugtv.cc) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
+      "sourceLine": "[ThugTV](https://thugtv.cc) or [iMovies](https://imovies.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
     },
     {
       "category": "Stream Aggregators",
@@ -910,24 +914,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Daoban](https://daoban.lol/) - 4K / Dual Audio / External Subtitles / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "Cinema (BZ)",
-      "description": "1080p / Dual Audio / Ad-Toggle / Telegram",
-      "links": [
-        {
-          "label": "Cinema (BZ)",
-          "url": "https://cinema.army/"
-        },
-        {
-          "label": "Telegram",
-          "url": "https://t.me/cinemabz"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Cinema (BZ)](https://cinema.army/) - 1080p / Dual Audio / Ad-Toggle / [Telegram](https://t.me/cinemabz)"
     },
     {
       "category": "Stream Aggregators",
