@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-16T15:25:52.043Z",
-  "entryCount": 229,
+  "fetchedAt": "2026-12-17T10:59:08.173Z",
+  "entryCount": 231,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -19,38 +19,12 @@
   "entries": [
     {
       "category": "Stream Aggregators",
-      "title": "🌟 SweetFox, 2 or 111flix",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "SweetFox",
-          "url": "https://sweetfox.st/"
-        },
-        {
-          "label": "2",
-          "url": "http://sweetfox.app/"
-        },
-        {
-          "label": "111flix",
-          "url": "https://111flix.net/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[SweetFox](https://sweetfox.st/)**, [2](http://sweetfox.app/) or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 FlyStream, 2",
+      "title": "🌟 FlyStream",
       "description": "4K / Dual Audio / External Subs / Ad-Toggle / Subreddit / Discord",
       "links": [
         {
           "label": "FlyStream",
           "url": "https://flystream.net/"
-        },
-        {
-          "label": "2",
-          "url": "https://flystream.pk/"
         },
         {
           "label": "Subreddit",
@@ -63,7 +37,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[FlyStream](https://flystream.net/)**, [2](https://flystream.pk/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
+      "sourceLine": "🌟 **[FlyStream](https://flystream.net/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
     },
     {
       "category": "Stream Aggregators",
@@ -258,7 +232,7 @@
       "links": [
         {
           "label": "Atlantic",
-          "url": "https://atlantic.bz/"
+          "url": "https://atlantic.st/"
         },
         {
           "label": "fprime",
@@ -271,7 +245,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Atlantic](https://atlantic.bz/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/rgrcFuRRS)"
+      "sourceLine": "🌟 **[Atlantic](https://atlantic.st/)** or [fprime](https://fprime.at/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/rgrcFuRRS)"
     },
     {
       "category": "Stream Aggregators",
@@ -297,29 +271,25 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Flixer, 2, 3 or Hexa",
-      "description": "1080p / Ad-Toggle",
+      "title": "🌟 SweetFox, 2 or 111flix",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
-          "label": "Flixer",
-          "url": "https://flixer.gd"
+          "label": "SweetFox",
+          "url": "https://sweetfox.st/"
         },
         {
           "label": "2",
-          "url": "https://flixer.su"
+          "url": "http://sweetfox.app/"
         },
         {
-          "label": "3",
-          "url": "https://flixer.cx"
-        },
-        {
-          "label": "Hexa",
-          "url": "https://hexa.su/"
+          "label": "111flix",
+          "url": "https://111flix.net/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.su), [3](https://flixer.cx) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
+      "sourceLine": "🌟 **[SweetFox](https://sweetfox.st/)**, [2](http://sweetfox.app/) or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -621,6 +591,32 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ Flixer, 2, 3 or Hexa",
+      "description": "1080p / Ad-Toggle",
+      "links": [
+        {
+          "label": "Flixer",
+          "url": "https://flixer.gd"
+        },
+        {
+          "label": "2",
+          "url": "https://flixer.su"
+        },
+        {
+          "label": "3",
+          "url": "https://flixer.cx"
+        },
+        {
+          "label": "Hexa",
+          "url": "https://hexa.su/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.su), [3](https://flixer.cx) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "watched",
       "description": "4K / Dual Audio / External Subs / Popup + Redirect Free",
       "links": [
@@ -900,7 +896,7 @@
     {
       "category": "Stream Aggregators",
       "title": "Daoban",
-      "description": "4K / Dual Audio / External Subtitles / Popup + Redirect Free / Discord",
+      "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
       "links": [
         {
           "label": "Daoban",
@@ -913,7 +909,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Daoban](https://daoban.lol/) - 4K / Dual Audio / External Subtitles / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
+      "sourceLine": "[Daoban](https://daoban.lol/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
     },
     {
       "category": "Stream Aggregators",
@@ -1018,7 +1014,7 @@
     {
       "category": "Stream Aggregators",
       "title": "Shrooms",
-      "description": "4K / External Subtitles / Popup + Redirect Free",
+      "description": "4K / External Subs / Popup + Redirect Free",
       "links": [
         {
           "label": "Shrooms",
@@ -1027,7 +1023,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Shrooms](https://shrooms.llc/) - 4K / External Subtitles / Popup + Redirect Free"
+      "sourceLine": "[Shrooms](https://shrooms.llc/) - 4K / External Subs / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1168,7 +1164,7 @@
     {
       "category": "Stream Aggregators",
       "title": "NontonFlix",
-      "description": "1080p / Dual Audio / External Subtitles / Pop up + Redirect Free",
+      "description": "1080p / Dual Audio / External Subs / Pop up + Redirect Free",
       "links": [
         {
           "label": "NontonFlix",
@@ -1177,7 +1173,21 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[NontonFlix](https://nontonflix.com/) - 1080p / Dual Audio / External Subtitles / Pop up + Redirect Free"
+      "sourceLine": "[NontonFlix](https://nontonflix.com/) - 1080p / Dual Audio / External Subs / Pop up + Redirect Free"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Nflix",
+      "description": "4K / External Subs / Pop up + Redirect Free",
+      "links": [
+        {
+          "label": "Nflix",
+          "url": "https://nflixtv.cc/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Nflix](https://nflixtv.cc/) - 4K / External Subs / Pop up + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1277,22 +1287,8 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Movi47",
-      "description": "4K / Dual Audio / Pop up + Redirect Free",
-      "links": [
-        {
-          "label": "Movi47",
-          "url": "https://movi47.site/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Movi47](https://movi47.site/) - 4K / Dual Audio / Pop up + Redirect Free"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "Cyneva",
-      "description": "4K / Dual Audio / External Subtitles / Pop up + Redirect Free",
+      "description": "4K / Dual Audio / External Subs / Pop up + Redirect Free",
       "links": [
         {
           "label": "Cyneva",
@@ -1301,7 +1297,21 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Cyneva](https://cyneva.space/) - 4K / Dual Audio / External Subtitles / Pop up + Redirect Free"
+      "sourceLine": "[Cyneva](https://cyneva.space/) - 4K / Dual Audio / External Subs / Pop up + Redirect Free"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Donkey",
+      "description": "1080p / Dual Audio / Ad-Toggle",
+      "links": [
+        {
+          "label": "Donkey",
+          "url": "https://www.donkey.to/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Donkey](https://www.donkey.to/) - 1080p / Dual Audio / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -1474,6 +1484,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Kofi](https://kofi.mov/) - 720p / [Discord](https://discord.com/invite/JsJqRzrjaG)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Movi47",
+      "description": "4K / Dual Audio",
+      "links": [
+        {
+          "label": "Movi47",
+          "url": "https://movi47.site/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Movi47](https://movi47.site/) - 4K / Dual Audio"
     },
     {
       "category": "Stream Aggregators",
@@ -1686,7 +1710,7 @@
     {
       "category": "Dedicated-Server",
       "title": "⭐ Bikiniflix",
-      "description": "4K / Dual Audio / External Subtitles",
+      "description": "4K / Dual Audio / External Subs",
       "links": [
         {
           "label": "Bikiniflix",
@@ -1695,7 +1719,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Bikiniflix](https://bikiniflix.xyz/)** - 4K / Dual Audio / External Subtitles"
+      "sourceLine": "⭐ **[Bikiniflix](https://bikiniflix.xyz/)** - 4K / Dual Audio / External Subs"
     },
     {
       "category": "Dedicated-Server",
