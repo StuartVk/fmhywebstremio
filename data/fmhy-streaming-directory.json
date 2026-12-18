@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-17T10:59:08.173Z",
+  "fetchedAt": "2026-12-18T10:35:44.126Z",
   "entryCount": 231,
   "categories": [
     "Stream Aggregators",
@@ -17,28 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 FlyStream",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Subreddit / Discord",
-      "links": [
-        {
-          "label": "FlyStream",
-          "url": "https://flystream.net/"
-        },
-        {
-          "label": "Subreddit",
-          "url": "https://www.reddit.com/r/FlyStream/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/flystream"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[FlyStream](https://flystream.net/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 CineLite",
@@ -293,21 +271,25 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Nexa",
-      "description": "4K / Popup + Redirect Free / Discord",
+      "title": "🌟 FlyStream",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Subreddit / Discord",
       "links": [
         {
-          "label": "Nexa",
-          "url": "https://nexa.mov/"
+          "label": "FlyStream",
+          "url": "https://flystream.net/"
+        },
+        {
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/FlyStream/"
         },
         {
           "label": "Discord",
-          "url": "https://discord.com/invite/Yb6vu9xxUR"
+          "url": "https://discord.gg/flystream"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)"
+      "sourceLine": "🌟 **[FlyStream](https://flystream.net/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
     },
     {
       "category": "Stream Aggregators",
@@ -359,12 +341,16 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Spacedom",
+      "title": "⭐ Spacedom, [2](https//grand.spacedom.vip/), 3",
       "description": "4K / Dual Audio / Popup + Redirect Free / Discord",
       "links": [
         {
           "label": "Spacedom",
           "url": "https://spacedom.live/"
+        },
+        {
+          "label": "3",
+          "url": "https://spacedom.vip/"
         },
         {
           "label": "Discord",
@@ -373,7 +359,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)** - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
+      "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)**, [2](https//grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
     },
     {
       "category": "Stream Aggregators",
@@ -574,7 +560,7 @@
     {
       "category": "Stream Aggregators",
       "title": "⭐ MeowTV or FlickyStream",
-      "description": "1080p / Dual Audio / External Subs / Ad-Toggle",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
           "label": "MeowTV",
@@ -587,7 +573,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 1080p / Dual Audio / External Subs / Ad-Toggle"
+      "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -614,6 +600,24 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.su), [3](https://flixer.cx) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Nexa",
+      "description": "4K / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Nexa",
+          "url": "https://nexa.mov/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/Yb6vu9xxUR"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)"
     },
     {
       "category": "Stream Aggregators",
@@ -671,28 +675,6 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Reeflix",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Mirrors / Discord",
-      "links": [
-        {
-          "label": "Reeflix",
-          "url": "https://reeflix.st/"
-        },
-        {
-          "label": "Mirrors",
-          "url": "https://rentry.co/reeflix"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/29H2dUCS8"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Reeflix](https://reeflix.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://rentry.co/reeflix) / [Discord](https://discord.gg/29H2dUCS8)"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "M-Zone, 2",
       "description": "1080p / Dual Audio / External Subs / Popup + Redirect Free / Discord",
       "links": [
@@ -738,6 +720,28 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[ThugTV](https://thugtv.cc) or [iMovies](https://imovies.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Reeflix",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Mirrors / Discord",
+      "links": [
+        {
+          "label": "Reeflix",
+          "url": "https://reeflix.st/"
+        },
+        {
+          "label": "Mirrors",
+          "url": "https://rentry.co/reeflix"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/29H2dUCS8"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Reeflix](https://reeflix.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://rentry.co/reeflix) / [Discord](https://discord.gg/29H2dUCS8)"
     },
     {
       "category": "Stream Aggregators",
@@ -1315,6 +1319,36 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "frameXTV, 2 3 4",
+      "description": "4K / External Subs / Discord",
+      "links": [
+        {
+          "label": "frameXTV",
+          "url": "https://framextv.fun/"
+        },
+        {
+          "label": "2",
+          "url": "https://framextv.xyz/"
+        },
+        {
+          "label": "3",
+          "url": "https://framextv.tech/"
+        },
+        {
+          "label": "4",
+          "url": "https://framextv.cc/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/vPCHZ6PgRX"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[frameXTV](https://framextv.fun/), [2](https://framextv.xyz/) [3](https://framextv.tech/) [4](https://framextv.cc/) - 4K / External Subs / [Discord](https://discord.gg/vPCHZ6PgRX)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "Mapple",
       "description": "4K / External Subs / Telegram",
       "links": [
@@ -1412,24 +1446,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Zoryva X](https://zoryva.me/) - 1080p / Dual Audio / External Subs"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "frameXTV",
-      "description": "4K / External Subs / Discord",
-      "links": [
-        {
-          "label": "frameXTV",
-          "url": "https://framextv.fun/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/vPCHZ6PgRX"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[frameXTV](https://framextv.fun/) - 4K / External Subs / [Discord](https://discord.gg/vPCHZ6PgRX)"
     },
     {
       "category": "Stream Aggregators",
@@ -1771,17 +1787,21 @@
     },
     {
       "category": "Dedicated-Server",
-      "title": "⭐ TungTube",
-      "description": "4K / Dual Audio / Pop up + Redirect Free",
+      "title": "⭐ TungTube or Kinora- 4K / Dual Audio / Pop up + Redirect Free",
+      "description": "",
       "links": [
         {
           "label": "TungTube",
           "url": "https://media.tung.download/"
+        },
+        {
+          "label": "Kinora",
+          "url": "https://kinora.lol/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[TungTube](https://media.tung.download/)** - 4K / Dual Audio / Pop up + Redirect Free"
+      "sourceLine": "⭐ **[TungTube](https://media.tung.download/)** or [Kinora](https://kinora.lol/)- 4K / Dual Audio / Pop up + Redirect Free"
     },
     {
       "category": "Dedicated-Server",
