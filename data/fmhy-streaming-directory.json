@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-20T10:11:06.225Z",
-  "entryCount": 230,
+  "fetchedAt": "2026-12-21T11:52:20.314Z",
+  "entryCount": 227,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,58 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 Vivarium, 2 or Sinya",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "Vivarium",
-          "url": "https://vivarium.st/"
-        },
-        {
-          "label": "2",
-          "url": "https://vivarium.cx/"
-        },
-        {
-          "label": "Sinya",
-          "url": "https://sinya.st/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/pxVxUdFxj5"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 ArrowTV, 2 or Cinezo, 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "ArrowTV",
-          "url": "https://arrowtv.net/"
-        },
-        {
-          "label": "2",
-          "url": "https://arrowtv.st/"
-        },
-        {
-          "label": "Cinezo",
-          "url": "https://www.cinezo.st/"
-        },
-        {
-          "label": "2",
-          "url": "https://www.flikhub.net/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 Cinejoy",
@@ -289,47 +237,55 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ dulo",
-      "description": "4K / External Subs / Ad-Toggle / Discord",
+      "title": "🌟 Vivarium, 2 or Sinya",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "dulo",
-          "url": "https://dulo.mov/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/kSsqjhE2Sp"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[dulo](https://dulo.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "⭐ Spacedom, 2, 3",
-      "description": "4K / Dual Audio / Popup + Redirect Free / Discord",
-      "links": [
-        {
-          "label": "Spacedom",
-          "url": "https://spacedom.live/"
+          "label": "Vivarium",
+          "url": "https://vivarium.st/"
         },
         {
           "label": "2",
-          "url": "https://grand.spacedom.vip/"
+          "url": "https://vivarium.cx/"
         },
         {
-          "label": "3",
-          "url": "https://spacedom.vip/"
+          "label": "Sinya",
+          "url": "https://sinya.st/"
         },
         {
           "label": "Discord",
-          "url": "https://discord.com/invite/6NU9thcPYs"
+          "url": "https://discord.gg/pxVxUdFxj5"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
+      "sourceLine": "🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "🌟 ArrowTV, 2 or Cinezo, 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
+      "links": [
+        {
+          "label": "ArrowTV",
+          "url": "https://arrowtv.net/"
+        },
+        {
+          "label": "2",
+          "url": "https://arrowtv.st/"
+        },
+        {
+          "label": "Cinezo",
+          "url": "https://www.cinezo.st/"
+        },
+        {
+          "label": "2",
+          "url": "https://www.flikhub.net/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -618,6 +574,50 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) or [wolftv](https://wolftv.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ dulo",
+      "description": "4K / External Subs / Ad-Toggle / Discord",
+      "links": [
+        {
+          "label": "dulo",
+          "url": "https://dulo.mov/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/kSsqjhE2Sp"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[dulo](https://dulo.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Spacedom, 2, 3",
+      "description": "4K / Dual Audio / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Spacedom",
+          "url": "https://spacedom.live/"
+        },
+        {
+          "label": "2",
+          "url": "https://grand.spacedom.vip/"
+        },
+        {
+          "label": "3",
+          "url": "https://spacedom.vip/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/6NU9thcPYs"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
     },
     {
       "category": "Stream Aggregators",
@@ -1446,20 +1446,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Zoryva X](https://zoryva.me/) - 1080p / Dual Audio / External Subs"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "Nocturne",
-      "description": "1080p / Popup + Redirect Free",
-      "links": [
-        {
-          "label": "Nocturne",
-          "url": "https://nocturne.rip/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Nocturne](https://nocturne.rip/) - 1080p / Popup + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -2369,20 +2355,6 @@
     },
     {
       "category": "Multi-Server",
-      "title": "Notflix",
-      "description": "100+ Sources / Popup + Redirect Free",
-      "links": [
-        {
-          "label": "Notflix",
-          "url": "https://www.notflixtv.com/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Notflix](https://www.notflixtv.com/) - 100+ Sources / Popup + Redirect Free"
-    },
-    {
-      "category": "Multi-Server",
       "title": "CandleStream",
       "description": "21 Sources / Popup + Redirect Free",
       "links": [
@@ -2644,24 +2616,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[CineNest](https://cine-nest-nine.vercel.app/) - 32 Sources / Popup + Redirect Free"
-    },
-    {
-      "category": "Multi-Server",
-      "title": "Pawflix",
-      "description": "41 Sources / Redirect + Popup Free / Invite",
-      "links": [
-        {
-          "label": "Pawflix",
-          "url": "https://pawflix.foo.ng/"
-        },
-        {
-          "label": "Invite",
-          "url": "https://discord.gg/rwFvbagDTx"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Pawflix](https://pawflix.foo.ng/) - 41 Sources / Redirect + Popup Free / [Invite](https://discord.gg/rwFvbagDTx)"
     },
     {
       "category": "Multi-Server",
