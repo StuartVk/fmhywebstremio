@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-21T11:52:20.314Z",
-  "entryCount": 227,
+  "fetchedAt": "2026-12-22T11:40:20.917Z",
+  "entryCount": 224,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -19,26 +19,12 @@
   "entries": [
     {
       "category": "Stream Aggregators",
-      "title": "🌟 Cinejoy",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "Cinejoy",
-          "url": "https://cinejoy.pk/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "🌟 Movy or Racz",
       "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
           "label": "Movy",
-          "url": "https://www.movy.sx/"
+          "url": "http://movy.sc/"
         },
         {
           "label": "Racz",
@@ -47,7 +33,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Movy](https://www.movy.sx/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle"
+      "sourceLine": "🌟 **[Movy](http://movy.sc/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -289,25 +275,17 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ BingeBang",
-      "description": "4K / External Subs / Ad-Toggle / Status / Discord",
+      "title": "🌟 Cinejoy",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
-          "label": "BingeBang",
-          "url": "https://bingebang.sx/"
-        },
-        {
-          "label": "Status",
-          "url": "https://bingebang.club/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.com/invite/v3EmsANYNM"
+          "label": "Cinejoy",
+          "url": "https://cinejoy.pk/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
+      "sourceLine": "🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -621,6 +599,46 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ BingeBang",
+      "description": "4K / External Subs / Ad-Toggle / Status / Discord",
+      "links": [
+        {
+          "label": "BingeBang",
+          "url": "https://bingebang.sx/"
+        },
+        {
+          "label": "Status",
+          "url": "https://bingebang.club/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/v3EmsANYNM"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "RIVO",
+      "description": "1080p / Dual Audio / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "RIVO",
+          "url": "https://rivo.st/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/jKRZrTTWd4"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[RIVO](https://rivo.st/) - 1080p / Dual Audio / Popup + Redirect Free / [Discord](https://discord.gg/jKRZrTTWd4)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "watched",
       "description": "4K / Dual Audio / External Subs / Popup + Redirect Free",
       "links": [
@@ -817,40 +835,6 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Tonitrus, 2, 3",
-      "description": "4K / Popup + Redirect Free / External Subs / Status / Mirrors / Telegram",
-      "links": [
-        {
-          "label": "Tonitrus",
-          "url": "https://tonitrus.online/"
-        },
-        {
-          "label": "2",
-          "url": "https://tonitrus.live/"
-        },
-        {
-          "label": "3",
-          "url": "https://tonitrus.stream/"
-        },
-        {
-          "label": "Status",
-          "url": "https://tonitrus.online/status"
-        },
-        {
-          "label": "Mirrors",
-          "url": "https://tonitrus.site/"
-        },
-        {
-          "label": "Telegram",
-          "url": "https://t.me/tonitrus_updates"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Tonitrus](https://tonitrus.online/), [2](https://tonitrus.live/), [3](https://tonitrus.stream/) - 4K / Popup + Redirect Free / External Subs  / [Status](https://tonitrus.online/status) / [Mirrors](https://tonitrus.site/) / [Telegram](https://t.me/tonitrus_updates)"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "SvStream, 2, 3",
       "description": "4K / External Subs / Ad-Toggle / Status",
       "links": [
@@ -931,24 +915,6 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "RIVO",
-      "description": "1080p / Dual Audio / Popup + Redirect Free / Discord",
-      "links": [
-        {
-          "label": "RIVO",
-          "url": "https://rivo.st/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/jKRZrTTWd4"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[RIVO](https://rivo.st/) - 1080p / Dual Audio / Popup + Redirect Free / [Discord](https://discord.gg/jKRZrTTWd4)"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "TaroFlix or Cinetaro",
       "description": "4K / Dual Audio / Ad-Toggle",
       "links": [
@@ -978,24 +944,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Chillnight](https://chillnight.cc/) - 1080p / Dual Audio / External Subs"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "Zenox",
-      "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
-      "links": [
-        {
-          "label": "Zenox",
-          "url": "https://zenox.lol/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.com/invite/mYvhW9FNC9"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Zenox](https://zenox.lol/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/mYvhW9FNC9)"
     },
     {
       "category": "Stream Aggregators",
@@ -1186,12 +1134,12 @@
       "links": [
         {
           "label": "Nflix",
-          "url": "https://nflixtv.cc/"
+          "url": "https://nflixtv.eu/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Nflix](https://nflixtv.cc/) - 4K / External Subs / Pop up + Redirect Free"
+      "sourceLine": "[Nflix](https://nflixtv.eu/) - 4K / External Subs / Pop up + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1319,24 +1267,12 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "frameXTV, 2 3 4",
+      "title": "frameXTV",
       "description": "4K / External Subs / Discord",
       "links": [
         {
           "label": "frameXTV",
-          "url": "https://framextv.fun/"
-        },
-        {
-          "label": "2",
-          "url": "https://framextv.xyz/"
-        },
-        {
-          "label": "3",
-          "url": "https://framextv.tech/"
-        },
-        {
-          "label": "4",
-          "url": "https://framextv.cc/"
+          "url": "https://framextv.app/"
         },
         {
           "label": "Discord",
@@ -1345,7 +1281,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[frameXTV](https://framextv.fun/), [2](https://framextv.xyz/) [3](https://framextv.tech/) [4](https://framextv.cc/) - 4K / External Subs / [Discord](https://discord.gg/vPCHZ6PgRX)"
+      "sourceLine": "[frameXTV](https://framextv.app/) - 4K / External Subs / [Discord](https://discord.gg/vPCHZ6PgRX)"
     },
     {
       "category": "Stream Aggregators",
@@ -1880,20 +1816,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Flixtrz](https://flixtrz.com/) - 720p / Dual Audio / Ad-Toggle"
-    },
-    {
-      "category": "Dedicated-Server",
-      "title": "Abibli",
-      "description": "720p / Dual Audio / Popup + Redirect Free",
-      "links": [
-        {
-          "label": "Abibli",
-          "url": "https://abibli.com/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Abibli](https://abibli.com/) - 720p / Dual Audio / Popup + Redirect Free"
     },
     {
       "category": "Dedicated-Server",
@@ -2759,15 +2681,11 @@
     },
     {
       "category": "Multi-Server",
-      "title": "Moviepire, 2",
+      "title": "Phland",
       "description": "38 Sources / Telegram",
       "links": [
         {
-          "label": "Moviepire",
-          "url": "https://moviepire.ru/"
-        },
-        {
-          "label": "2",
+          "label": "Phland",
           "url": "https://phland.org/"
         },
         {
@@ -2777,7 +2695,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Moviepire](https://moviepire.ru/), [2](https://phland.org/) - 38 Sources / [Telegram](https://t.me/hdoboxapk2)"
+      "sourceLine": "[Phland](https://phland.org/) - 38 Sources / [Telegram](https://t.me/hdoboxapk2)"
     },
     {
       "category": "Multi-Server",
