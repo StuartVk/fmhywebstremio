@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-25T11:34:15.335Z",
+  "fetchedAt": "2026-12-26T11:00:03.972Z",
   "entryCount": 224,
   "categories": [
     "Stream Aggregators",
@@ -17,40 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 7Movies, 2, 3",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Mirrors / Discord / Telegram",
-      "links": [
-        {
-          "label": "7Movies",
-          "url": "https://7movies.mn/"
-        },
-        {
-          "label": "2",
-          "url": "https://7shows.st/"
-        },
-        {
-          "label": "3",
-          "url": "https://7movies.la/"
-        },
-        {
-          "label": "Mirrors",
-          "url": "https://7movies.fyi/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/JxgRaYMVHF"
-        },
-        {
-          "label": "Telegram",
-          "url": "https://t.me/+0XhCnzzvCt9hMTNl"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/), [3](https://7movies.la/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.fyi/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 Catflix",
@@ -289,29 +255,37 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ moanatv., 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status / Discord",
+      "title": "🌟 7Movies, 2, 3",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Mirrors / Discord / Telegram",
       "links": [
         {
-          "label": "moanatv.",
-          "url": "https://moanatv.live/"
+          "label": "7Movies",
+          "url": "https://7movies.mn/"
         },
         {
           "label": "2",
-          "url": "https://moanatv.lfmx.app/beta"
+          "url": "https://7shows.st/"
         },
         {
-          "label": "Status",
-          "url": "https://rentry.co/moanatv"
+          "label": "3",
+          "url": "https://7movies.la/"
+        },
+        {
+          "label": "Mirrors",
+          "url": "https://7movies.fyi/"
         },
         {
           "label": "Discord",
-          "url": "https://discord.gg/7CBgYwN82F"
+          "url": "https://discord.gg/JxgRaYMVHF"
+        },
+        {
+          "label": "Telegram",
+          "url": "https://t.me/+0XhCnzzvCt9hMTNl"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[moanatv.](https://moanatv.live/)**, [2](https://moanatv.lfmx.app/beta) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)"
+      "sourceLine": "🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/), [3](https://7movies.la/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.fyi/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)"
     },
     {
       "category": "Stream Aggregators",
@@ -386,16 +360,20 @@
     {
       "category": "Stream Aggregators",
       "title": "⭐ Sleepy",
-      "description": "4K / External Subs / Pop up + Redirect Free",
+      "description": "4K / External Subs / Pop up + Redirect Free / Discord",
       "links": [
         {
           "label": "Sleepy",
           "url": "https://sleepy.lat/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/MPbknXWBRk"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free"
+      "sourceLine": "⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free / [Discord](https://discord.gg/MPbknXWBRk)"
     },
     {
       "category": "Stream Aggregators",
@@ -462,7 +440,7 @@
     {
       "category": "Stream Aggregators",
       "title": "⭐ Ghostflix, 2 or wolftv",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status, 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status, 2 / Discord",
       "links": [
         {
           "label": "Ghostflix",
@@ -483,11 +461,15 @@
         {
           "label": "2",
           "url": "https://redflix.fans/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/sm6drh3JEP"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) or [wolftv](https://wolftv.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/)"
+      "sourceLine": "⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) or [wolftv](https://wolftv.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/) / [Discord](https://discord.gg/sm6drh3JEP)"
     },
     {
       "category": "Stream Aggregators",
@@ -635,6 +617,58 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ moanatv., 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Status / Discord",
+      "links": [
+        {
+          "label": "moanatv.",
+          "url": "https://moanatv.live/"
+        },
+        {
+          "label": "2",
+          "url": "https://moanatv.lfmx.app/beta"
+        },
+        {
+          "label": "Status",
+          "url": "https://rentry.co/moanatv"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/7CBgYwN82F"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[moanatv.](https://moanatv.live/)**, [2](https://moanatv.lfmx.app/beta) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://rentry.co/moanatv) / [Discord](https://discord.gg/7CBgYwN82F)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ ThugTV or iMovies",
+      "description": "4K / Dual Audio / Ad-Toggle / Telegram / Discord",
+      "links": [
+        {
+          "label": "ThugTV",
+          "url": "https://thugtv.cc"
+        },
+        {
+          "label": "iMovies",
+          "url": "https://imovies.st"
+        },
+        {
+          "label": "Telegram",
+          "url": "https://t.me/thugtvonline"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/kZWYkvuGhM"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[ThugTV](https://thugtv.cc)** or [iMovies](https://imovies.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "RIVO",
       "description": "4K / Dual Audio / Ad-Toggle / Discord",
       "links": [
@@ -702,12 +736,12 @@
         },
         {
           "label": "Discord",
-          "url": "https://discord.gg/29H2dUCS8"
+          "url": "https://discord.gg/kFyb9f4P29"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Reeflix](https://reeflix.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://rentry.co/reeflix) / [Discord](https://discord.gg/29H2dUCS8)"
+      "sourceLine": "[Reeflix](https://reeflix.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://rentry.co/reeflix) / [Discord](https://discord.gg/kFyb9f4P29)"
     },
     {
       "category": "Stream Aggregators",
@@ -787,29 +821,25 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "ThugTV or iMovies",
-      "description": "4K / Dual Audio / Ad-Toggle / Telegram / Discord",
+      "title": "4Movie",
+      "description": "4K / Dual Audio / Ad-Toggle / External Subs / Telegram / Discord",
       "links": [
         {
-          "label": "ThugTV",
-          "url": "https://thugtv.cc"
-        },
-        {
-          "label": "iMovies",
-          "url": "https://imovies.st"
+          "label": "4Movie",
+          "url": "https://4movie.in/"
         },
         {
           "label": "Telegram",
-          "url": "https://t.me/thugtvonline"
+          "url": "https://t.me/fourmovie_update"
         },
         {
           "label": "Discord",
-          "url": "https://discord.gg/kZWYkvuGhM"
+          "url": "https://discord.gg/vS8uWRhHn"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[ThugTV](https://thugtv.cc) or [iMovies](https://imovies.st) - 4K / Dual Audio / Ad-Toggle / [Telegram](https://t.me/thugtvonline) / [Discord](https://discord.gg/kZWYkvuGhM)"
+      "sourceLine": "[4Movie](https://4movie.in/) - 4K / Dual Audio / Ad-Toggle / External Subs / [Telegram](https://t.me/fourmovie_update) / [Discord](https://discord.gg/vS8uWRhHn)"
     },
     {
       "category": "Stream Aggregators",
@@ -943,24 +973,6 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "4Movie",
-      "description": "1080p / Dual Audio / Ad-Toggle / External Subs / Discord",
-      "links": [
-        {
-          "label": "4Movie",
-          "url": "https://4movie.in/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/vS8uWRhHn"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[4Movie](https://4movie.in/) - 1080p / Dual Audio / Ad-Toggle / External Subs / [Discord](https://discord.gg/vS8uWRhHn)"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "Shrooms",
       "description": "4K / External Subs / Popup + Redirect Free",
       "links": [
@@ -1008,16 +1020,20 @@
     {
       "category": "Stream Aggregators",
       "title": "StreamlyFun",
-      "description": "4K / Popup + Redirect Free",
+      "description": "4K / Popup + Redirect Free / Discord",
       "links": [
         {
           "label": "StreamlyFun",
           "url": "https://streamlyfun.nl/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/ChSGjQrcek"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[StreamlyFun](https://streamlyfun.nl/) - 4K / Popup + Redirect Free"
+      "sourceLine": "[StreamlyFun](https://streamlyfun.nl/) - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/ChSGjQrcek)"
     },
     {
       "category": "Stream Aggregators",
@@ -1603,7 +1619,7 @@
     },
     {
       "category": "Dedicated-Server",
-      "title": "⭐ Cno / Beta or Flicx",
+      "title": "⭐ Cno / Beta, 2",
       "description": "4K / External Subs / Pop up + Redirect Free",
       "links": [
         {
@@ -1615,13 +1631,13 @@
           "url": "https://beta.cno.to/"
         },
         {
-          "label": "Flicx",
-          "url": "https://fli.cx/"
+          "label": "2",
+          "url": "https://movy.pw/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Cno](https://cno.to/)** / [Beta](https://beta.cno.to/) or [Flicx](https://fli.cx/) - 4K / External Subs / Pop up + Redirect Free"
+      "sourceLine": "⭐ **[Cno](https://cno.to/)** / [Beta](https://beta.cno.to/), [2](https://movy.pw/) - 4K / External Subs / Pop up + Redirect Free"
     },
     {
       "category": "Dedicated-Server",
