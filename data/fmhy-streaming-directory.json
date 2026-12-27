@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-26T11:00:03.972Z",
+  "fetchedAt": "2026-12-27T11:11:36.112Z",
   "entryCount": 224,
   "categories": [
     "Stream Aggregators",
@@ -17,24 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 Catflix",
-      "description": "4K / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "Catflix",
-          "url": "https://catflix.mov/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/bpjvTntjz"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/bpjvTntjz)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 PopcornMovies or BingeBox",
@@ -140,7 +122,7 @@
     {
       "category": "Stream Aggregators",
       "title": "🌟 CineLite",
-      "description": "4K / Dual Audio / Ad-Toggle / Status",
+      "description": "4K / Dual Audio / Ad-Toggle / Status / Discord",
       "links": [
         {
           "label": "CineLite",
@@ -149,11 +131,15 @@
         {
           "label": "Status",
           "url": "https://rentry.co/cinelite"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/wMh5nU24n"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite)"
+      "sourceLine": "🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/wMh5nU24n)"
     },
     {
       "category": "Stream Aggregators",
@@ -289,21 +275,39 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Cuebox or Reelix",
-      "description": "4K / External Subs / Ad-Toggle",
+      "title": "🌟 Catflix",
+      "description": "4K / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "Cuebox",
-          "url": "https://cuebox.tv/"
+          "label": "Catflix",
+          "url": "https://catflix.mov/"
         },
         {
-          "label": "Reelix",
-          "url": "https://reelix.ac/"
+          "label": "Discord",
+          "url": "https://discord.gg/bpjvTntjz"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Cuebox](https://cuebox.tv/)** or [Reelix](https://reelix.ac/) - 4K / External Subs / Ad-Toggle"
+      "sourceLine": "🌟 **[Catflix](https://catflix.mov/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/bpjvTntjz)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "🌟 dulo",
+      "description": "4K / External Subs / Ad-Toggle / Discord",
+      "links": [
+        {
+          "label": "dulo",
+          "url": "https://dulo.foo/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/kSsqjhE2Sp"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "🌟 **[dulo](https://dulo.foo/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)"
     },
     {
       "category": "Stream Aggregators",
@@ -470,24 +474,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[Ghostflix](https://ghostflix.st/)**, [2](https://redflix.ac/) or [wolftv](https://wolftv.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Status](https://ghostflix.top/), [2](https://redflix.fans/) / [Discord](https://discord.gg/sm6drh3JEP)"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "⭐ dulo",
-      "description": "4K / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "dulo",
-          "url": "https://dulo.foo/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/kSsqjhE2Sp"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[dulo](https://dulo.foo/)** - 4K / External Subs / Ad-Toggle / [Discord](https://discord.gg/kSsqjhE2Sp)"
     },
     {
       "category": "Stream Aggregators",
@@ -669,6 +655,24 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ Cuebox or Reelix",
+      "description": "4K / External Subs / Ad-Toggle",
+      "links": [
+        {
+          "label": "Cuebox",
+          "url": "https://cuebox.tv/"
+        },
+        {
+          "label": "Reelix",
+          "url": "https://reelix.ac/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Cuebox](https://cuebox.tv/)** or [Reelix](https://reelix.ac/) - 4K / External Subs / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "RIVO",
       "description": "4K / Dual Audio / Ad-Toggle / Discord",
       "links": [
@@ -777,12 +781,16 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Bingr or SnugTV",
+      "title": "Bingr, 2 or SnugTV",
       "description": "4k / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
           "label": "Bingr",
           "url": "https://bingr.st/home"
+        },
+        {
+          "label": "2",
+          "url": "https://bingr.ac/home"
         },
         {
           "label": "SnugTV",
@@ -795,7 +803,37 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Bingr](https://bingr.st/home) or [SnugTV](https://snugtv.one/) - 4k / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/Dxq6bFv4FP)"
+      "sourceLine": "[Bingr](https://bingr.st/home), [2](https://bingr.ac/home) or [SnugTV](https://snugtv.one/) - 4k / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/Dxq6bFv4FP)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "CinemaOS, 2, 3, 4",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
+      "links": [
+        {
+          "label": "CinemaOS",
+          "url": "https://cinemaos.live/"
+        },
+        {
+          "label": "2",
+          "url": "https://cinemaos.tech/"
+        },
+        {
+          "label": "3",
+          "url": "https://cinemaos.me"
+        },
+        {
+          "label": "4",
+          "url": "https://cinemaos.in"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/38yFnFCJnA"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[CinemaOS](https://cinemaos.live/), [2](https://cinemaos.tech/), [3](https://cinemaos.me), [4](https://cinemaos.in) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/38yFnFCJnA)"
     },
     {
       "category": "Stream Aggregators",
@@ -1048,36 +1086,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Bowd](https://bowdtv.com/) - 1080p / Dual Audio / Pop up + Redirect Free"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "CinemaOS, 2, 3, 4",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "CinemaOS",
-          "url": "https://cinemaos.live/"
-        },
-        {
-          "label": "2",
-          "url": "https://cinemaos.tech/"
-        },
-        {
-          "label": "3",
-          "url": "https://cinemaos.me"
-        },
-        {
-          "label": "4",
-          "url": "https://cinemaos.in"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/38yFnFCJnA"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[CinemaOS](https://cinemaos.live/), [2](https://cinemaos.tech/), [3](https://cinemaos.me), [4](https://cinemaos.in) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/38yFnFCJnA)"
     },
     {
       "category": "Stream Aggregators",
@@ -1619,7 +1627,7 @@
     },
     {
       "category": "Dedicated-Server",
-      "title": "⭐ Cno / Beta, 2",
+      "title": "⭐ Cno / Beta or Flicx",
       "description": "4K / External Subs / Pop up + Redirect Free",
       "links": [
         {
@@ -1631,13 +1639,13 @@
           "url": "https://beta.cno.to/"
         },
         {
-          "label": "2",
-          "url": "https://movy.pw/"
+          "label": "Flicx",
+          "url": "https://fli.cx/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Cno](https://cno.to/)** / [Beta](https://beta.cno.to/), [2](https://movy.pw/) - 4K / External Subs / Pop up + Redirect Free"
+      "sourceLine": "⭐ **[Cno](https://cno.to/)** / [Beta](https://beta.cno.to/) or [Flicx](https://fli.cx/) - 4K / External Subs / Pop up + Redirect Free"
     },
     {
       "category": "Dedicated-Server",
@@ -1886,7 +1894,7 @@
       "links": [
         {
           "label": "OnionPlay",
-          "url": "https://onionplay.ae/"
+          "url": "https://onionplay.media/"
         },
         {
           "label": "Discord",
@@ -1895,7 +1903,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[OnionPlay](https://onionplay.ae/) - 1080p / Switch to Dedicated First Player / [Discord](https://discord.com/invite/RjJgF755Pa)"
+      "sourceLine": "[OnionPlay](https://onionplay.media/) - 1080p / Switch to Dedicated First Player / [Discord](https://discord.com/invite/RjJgF755Pa)"
     },
     {
       "category": "Dedicated-Server",
@@ -2358,12 +2366,12 @@
       "links": [
         {
           "label": "Heartive",
-          "url": "https://heartives.pages.dev/"
+          "url": "https://heartive.watch/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[Heartive](https://heartives.pages.dev/) - 12 Sources / Ad-Toggle"
+      "sourceLine": "[Heartive](https://heartive.watch/) - 12 Sources / Ad-Toggle"
     },
     {
       "category": "Multi-Server",
@@ -3872,16 +3880,24 @@
     {
       "category": "Streaming Apps",
       "title": "⁠Vega-Desktop",
-      "description": "Streaming App / Windows, macOS, Linux",
+      "description": "Streaming App / Movies / TV / Anime / Windows, macOS, Linux / Plugins / Discord",
       "links": [
         {
           "label": "⁠Vega-Desktop",
           "url": "https://github.com/vega-org/vega-desktop"
+        },
+        {
+          "label": "Plugins",
+          "url": "https://github.com/Zenda-Cross/vega-providers"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/cr42m6maWy"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[⁠Vega-Desktop](https://github.com/vega-org/vega-desktop) - Streaming App / Windows, macOS, Linux"
+      "sourceLine": "[⁠Vega-Desktop](https://github.com/vega-org/vega-desktop) - Streaming App / Movies / TV / Anime / Windows, macOS, Linux / [Plugins](https://github.com/Zenda-Cross/vega-providers) / [Discord](https://discord.com/invite/cr42m6maWy)"
     },
     {
       "category": "Streaming Apps",
