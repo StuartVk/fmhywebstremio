@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-28T13:12:27.215Z",
+  "fetchedAt": "2026-12-29T12:37:07.326Z",
   "entryCount": 227,
   "categories": [
     "Stream Aggregators",
@@ -17,28 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 ShuttleTV, 2",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "ShuttleTV",
-          "url": "https://shuttletv.pk/"
-        },
-        {
-          "label": "2",
-          "url": "https://shuttletv.me/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/wsPmVB7ZJZ"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 SweetFox or 111flix",
@@ -349,25 +327,25 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Sleepy",
-      "description": "4K / External Subs / Pop up + Redirect Free / Status / Discord",
+      "title": "🌟 ShuttleTV, 2",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "Sleepy",
-          "url": "https://sleepy.lat/"
+          "label": "ShuttleTV",
+          "url": "https://shuttletv.pk/"
         },
         {
-          "label": "Status",
-          "url": "https://rentry.co/ypeels"
+          "label": "2",
+          "url": "https://shuttletv.me/"
         },
         {
           "label": "Discord",
-          "url": "https://discord.gg/MPbknXWBRk"
+          "url": "https://discord.gg/wsPmVB7ZJZ"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free / [Status](https://rentry.co/ypeels) / [Discord](https://discord.gg/MPbknXWBRk)"
+      "sourceLine": "🌟 **[ShuttleTV](https://shuttletv.pk/)**, [2](https://shuttletv.me/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/wsPmVB7ZJZ)"
     },
     {
       "category": "Stream Aggregators",
@@ -386,32 +364,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 4K / Dual Audio / External Subs / Ad-Toggle"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "⭐ Flixer, 2, 3 or Hexa",
-      "description": "1080p / Ad-Toggle",
-      "links": [
-        {
-          "label": "Flixer",
-          "url": "https://flixer.gd"
-        },
-        {
-          "label": "2",
-          "url": "https://flixer.su"
-        },
-        {
-          "label": "3",
-          "url": "https://flixer.cx"
-        },
-        {
-          "label": "Hexa",
-          "url": "https://hexa.su/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Flixer](https://flixer.gd)**, [2](https://flixer.su), [3](https://flixer.cx) or [Hexa](https://hexa.su/) - 1080p / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -575,12 +527,16 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Cuebox or Reelix",
+      "title": "⭐ Cuebox, Coreflix or Reelix",
       "description": "4K / External Subs / Ad-Toggle",
       "links": [
         {
           "label": "Cuebox",
           "url": "https://cuebox.tv/"
+        },
+        {
+          "label": "Coreflix",
+          "url": "https://coreflix.tv/"
         },
         {
           "label": "Reelix",
@@ -589,7 +545,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Cuebox](https://cuebox.tv/)** or [Reelix](https://reelix.ac/) - 4K / External Subs / Ad-Toggle"
+      "sourceLine": "⭐ **[Cuebox](https://cuebox.tv/)**, [Coreflix](https://coreflix.tv/) or [Reelix](https://reelix.ac/) - 4K / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -693,6 +649,50 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "⭐ Daoban, 2",
+      "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Daoban",
+          "url": "https://daoban.lol/"
+        },
+        {
+          "label": "2",
+          "url": "https://daoban.mom/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/BGDypgnpUm"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Daoban](https://daoban.lol/)**, [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Sleepy",
+      "description": "4K / External Subs / Pop up + Redirect Free / Status / Discord",
+      "links": [
+        {
+          "label": "Sleepy",
+          "url": "https://sleepy.lat/"
+        },
+        {
+          "label": "Status",
+          "url": "https://rentry.co/ypeels"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/MPbknXWBRk"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free / [Status](https://rentry.co/ypeels) / [Discord](https://discord.gg/MPbknXWBRk)"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "RIVO",
       "description": "4K / Dual Audio / Ad-Toggle / Discord",
       "links": [
@@ -751,28 +751,6 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "Daoban, 2",
-      "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
-      "links": [
-        {
-          "label": "Daoban",
-          "url": "https://daoban.lol/"
-        },
-        {
-          "label": "2",
-          "url": "https://daoban.mom/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.com/invite/BGDypgnpUm"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Daoban](https://daoban.lol/), [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
-    },
-    {
-      "category": "Stream Aggregators",
       "title": "Moonflix",
       "description": "1080p / Dual Audio / Ad-Toggle / Telegram / Discord",
       "links": [
@@ -814,24 +792,6 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Reeflix](https://reeflix.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://rentry.co/reeflix) / [Discord](https://discord.gg/kFyb9f4P29)"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "Lightflix or Afterdusk",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "Lightflix",
-          "url": "https://lightflix.app/"
-        },
-        {
-          "label": "Afterdusk",
-          "url": "https://afterdusk.app/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "[Lightflix](https://lightflix.app/) or [Afterdusk](https://afterdusk.app/) - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
@@ -1193,6 +1153,32 @@
     },
     {
       "category": "Stream Aggregators",
+      "title": "Flixer, 2, 3 or Hexa",
+      "description": "720p / Ad-Toggle",
+      "links": [
+        {
+          "label": "Flixer",
+          "url": "https://flixer.gd"
+        },
+        {
+          "label": "2",
+          "url": "https://flixer.su"
+        },
+        {
+          "label": "3",
+          "url": "https://flixer.cx"
+        },
+        {
+          "label": "Hexa",
+          "url": "https://hexa.su/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Flixer](https://flixer.gd), [2](https://flixer.su), [3](https://flixer.cx) or [Hexa](https://hexa.su/) - 720p / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
       "title": "Willow",
       "description": "1080p / 4K Guide / Discord",
       "links": [
@@ -1332,6 +1318,24 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[Donkey](https://www.donkey.to/) - 1080p / Dual Audio / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Lightflix or Afterdusk",
+      "description": "4K / Dual Audio / External Subs",
+      "links": [
+        {
+          "label": "Lightflix",
+          "url": "https://lightflix.app/"
+        },
+        {
+          "label": "Afterdusk",
+          "url": "https://afterdusk.app/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Lightflix](https://lightflix.app/) or [Afterdusk](https://afterdusk.app/) - 4K / Dual Audio / External Subs"
     },
     {
       "category": "Stream Aggregators",
