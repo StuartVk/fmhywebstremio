@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-30T11:55:14.984Z",
+  "fetchedAt": "2026-12-31T12:22:38.271Z",
   "entryCount": 227,
   "categories": [
     "Stream Aggregators",
@@ -17,50 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 SweetFox or 111flix",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
-      "links": [
-        {
-          "label": "SweetFox",
-          "url": "https://sweetfox.st/"
-        },
-        {
-          "label": "111flix",
-          "url": "https://111flix.net/"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[SweetFox](https://sweetfox.st/)** or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
-    },
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 FlyStream",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Mirrors / Subreddit / Discord",
-      "links": [
-        {
-          "label": "FlyStream",
-          "url": "https://flystream.net/"
-        },
-        {
-          "label": "Mirrors",
-          "url": "https://flystream.net/domains"
-        },
-        {
-          "label": "Subreddit",
-          "url": "https://www.reddit.com/r/FlyStream/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/flystream"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[FlyStream](https://flystream.net/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://flystream.net/domains) / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 CineLite",
@@ -349,39 +305,47 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ MeowTV or FlickyStream",
+      "title": "🌟 SweetFox or 111flix",
       "description": "4K / Dual Audio / External Subs / Ad-Toggle",
       "links": [
         {
-          "label": "MeowTV",
-          "url": "https://meowtv.ru/"
+          "label": "SweetFox",
+          "url": "https://sweetfox.st/"
         },
         {
-          "label": "FlickyStream",
-          "url": "https://flickystream.mov/"
+          "label": "111flix",
+          "url": "https://111flix.net/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 4K / Dual Audio / External Subs / Ad-Toggle"
+      "sourceLine": "🌟 **[SweetFox](https://sweetfox.st/)** or [111flix](https://111flix.net/) - 4K / Dual Audio / External Subs / Ad-Toggle"
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Nexa",
-      "description": "4K / Popup + Redirect Free / Discord",
+      "title": "🌟 FlyStream",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Mirrors / Subreddit / Discord",
       "links": [
         {
-          "label": "Nexa",
-          "url": "https://nexa.mov/"
+          "label": "FlyStream",
+          "url": "https://flystream.net/"
+        },
+        {
+          "label": "Mirrors",
+          "url": "https://flystream.net/domains"
+        },
+        {
+          "label": "Subreddit",
+          "url": "https://www.reddit.com/r/FlyStream/"
         },
         {
           "label": "Discord",
-          "url": "https://discord.com/invite/Yb6vu9xxUR"
+          "url": "https://discord.gg/flystream"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)"
+      "sourceLine": "🌟 **[FlyStream](https://flystream.net/)** - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://flystream.net/domains) / [Subreddit](https://www.reddit.com/r/FlyStream/) / [Discord](https://discord.gg/flystream)"
     },
     {
       "category": "Stream Aggregators",
@@ -632,7 +596,7 @@
       "links": [
         {
           "label": "4movie",
-          "url": "https://4movie.in/"
+          "url": "https://4movie.sbs/"
         },
         {
           "label": "Telegram",
@@ -640,16 +604,16 @@
         },
         {
           "label": "Discord",
-          "url": "https://discord.gg/vS8uWRhHn"
+          "url": "https://discord.gg/hbEPTqTE6"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[4movie](https://4movie.in/)** - 4K / Dual Audio / Ad-Toggle / External Subs / [Telegram](https://t.me/fourmovie_update) / [Discord](https://discord.gg/vS8uWRhHn)"
+      "sourceLine": "⭐ **[4movie](https://4movie.sbs/)** - 4K / Dual Audio / Ad-Toggle / External Subs / [Telegram](https://t.me/fourmovie_update) / [Discord](https://discord.gg/hbEPTqTE6)"
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Daoban, 2",
+      "title": "⭐ Daoban, 2, 3",
       "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
       "links": [
         {
@@ -661,13 +625,17 @@
           "url": "https://daoban.mom/"
         },
         {
+          "label": "3",
+          "url": "https://daoban.live/"
+        },
+        {
           "label": "Discord",
           "url": "https://discord.com/invite/BGDypgnpUm"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Daoban](https://daoban.lol/)**, [2](https://daoban.mom/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
+      "sourceLine": "⭐ **[Daoban](https://daoban.lol/)**, [2](https://daoban.mom/), [3](https://daoban.live/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
     },
     {
       "category": "Stream Aggregators",
@@ -690,6 +658,42 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[Sleepy](https://sleepy.lat/)** - 4K / External Subs / Pop up + Redirect Free / [Status](https://rentry.co/ypeels) / [Discord](https://discord.gg/MPbknXWBRk)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ MeowTV or FlickyStream",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle",
+      "links": [
+        {
+          "label": "MeowTV",
+          "url": "https://meowtv.ru/"
+        },
+        {
+          "label": "FlickyStream",
+          "url": "https://flickystream.mov/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[MeowTV](https://meowtv.ru/)** or [FlickyStream](https://flickystream.mov/) - 4K / Dual Audio / External Subs / Ad-Toggle"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Nexa",
+      "description": "4K / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Nexa",
+          "url": "https://nexa.mov/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/Yb6vu9xxUR"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)"
     },
     {
       "category": "Stream Aggregators",
@@ -1066,16 +1070,20 @@
     {
       "category": "Stream Aggregators",
       "title": "7Stream",
-      "description": "1080p / Dual Audio / External Subtitles / Ad-Toggle",
+      "description": "1080p / Dual Audio / External Subtitles / Ad-Toggle / Discord",
       "links": [
         {
           "label": "7Stream",
           "url": "https://7stream.dpdns.org/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/cjyDcmmvD"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[7Stream](https://7stream.dpdns.org/) - 1080p / Dual Audio / External Subtitles / Ad-Toggle"
+      "sourceLine": "[7Stream](https://7stream.dpdns.org/) - 1080p / Dual Audio / External Subtitles / Ad-Toggle / [Discord](https://discord.gg/cjyDcmmvD)"
     },
     {
       "category": "Stream Aggregators",
