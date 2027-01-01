@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2026-12-31T12:22:38.271Z",
-  "entryCount": 227,
+  "fetchedAt": "2027-01-01T12:51:53.263Z",
+  "entryCount": 229,
   "categories": [
     "Stream Aggregators",
     "P-Stream Forks",
@@ -17,28 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 CineLite",
-      "description": "4K / Dual Audio / Ad-Toggle / Status / Discord",
-      "links": [
-        {
-          "label": "CineLite",
-          "url": "https://cinelite.st/"
-        },
-        {
-          "label": "Status",
-          "url": "https://rentry.co/cinelite"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/wMh5nU24n"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/wMh5nU24n)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 Vivarium, 2 or Sinya",
@@ -349,29 +327,25 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ Spacedom, 2, 3",
-      "description": "4K / Dual Audio / Popup + Redirect Free / Discord",
+      "title": "🌟 CineLite",
+      "description": "4K / Dual Audio / Ad-Toggle / Status / Discord",
       "links": [
         {
-          "label": "Spacedom",
-          "url": "https://spacedom.live/"
+          "label": "CineLite",
+          "url": "https://cinelite.st/"
         },
         {
-          "label": "2",
-          "url": "https://grand.spacedom.vip/"
-        },
-        {
-          "label": "3",
-          "url": "https://spacedom.vip/"
+          "label": "Status",
+          "url": "https://rentry.co/cinelite"
         },
         {
           "label": "Discord",
-          "url": "https://discord.com/invite/6NU9thcPYs"
+          "url": "https://discord.gg/wMh5nU24n"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
+      "sourceLine": "🌟 **[CineLite](https://cinelite.st/)** - 4K / Dual Audio / Ad-Toggle / [Status](https://rentry.co/cinelite) / [Discord](https://discord.gg/wMh5nU24n)"
     },
     {
       "category": "Stream Aggregators",
@@ -694,6 +668,32 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[Nexa](https://nexa.mov/)** - 4K / Popup + Redirect Free / [Discord](https://discord.com/invite/Yb6vu9xxUR)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ Spacedom, 2, 3",
+      "description": "4K / Dual Audio / Popup + Redirect Free / Discord",
+      "links": [
+        {
+          "label": "Spacedom",
+          "url": "https://spacedom.live/"
+        },
+        {
+          "label": "2",
+          "url": "https://grand.spacedom.vip/"
+        },
+        {
+          "label": "3",
+          "url": "https://spacedom.vip/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/6NU9thcPYs"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
     },
     {
       "category": "Stream Aggregators",
@@ -1084,6 +1084,20 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "[7Stream](https://7stream.dpdns.org/) - 1080p / Dual Audio / External Subtitles / Ad-Toggle / [Discord](https://discord.gg/cjyDcmmvD)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "Watchly",
+      "description": "4K / Dual Audio / External Subtitles / Pop up + Redirect Free",
+      "links": [
+        {
+          "label": "Watchly",
+          "url": "https://watchly.bz/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "[Watchly](https://watchly.bz/) - 4K / Dual Audio / External Subtitles / Pop up + Redirect Free"
     },
     {
       "category": "Stream Aggregators",
@@ -1713,6 +1727,20 @@
     },
     {
       "category": "Dedicated-Server",
+      "title": "⭐ Moovie",
+      "description": "Dual Audio / External Subtitles / Pop up + Redirect Free",
+      "links": [
+        {
+          "label": "Moovie",
+          "url": "https://moovie.fun/"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[Moovie](https://moovie.fun/)** - Dual Audio / External Subtitles / Pop up + Redirect Free"
+    },
+    {
+      "category": "Dedicated-Server",
       "title": "⭐ Bikiniflix",
       "description": "4K / Dual Audio / External Subs",
       "links": [
@@ -2223,32 +2251,6 @@
     },
     {
       "category": "Multi-Server",
-      "title": "⭐ 1Waves, 1Flow or 1Tube",
-      "description": "8 Sources / Popup + Redirect Free / 4K Note",
-      "links": [
-        {
-          "label": "1Waves",
-          "url": "http://1waves.gd/"
-        },
-        {
-          "label": "1Flow",
-          "url": "http://1flow.st"
-        },
-        {
-          "label": "1Tube",
-          "url": "https://www.1tube.org/"
-        },
-        {
-          "label": "4K Note",
-          "url": "https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[1Waves](http://1waves.gd/)**, [1Flow](http://1flow.st) or [1Tube](https://www.1tube.org/) - 8 Sources / Popup + Redirect Free / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md)"
-    },
-    {
-      "category": "Multi-Server",
       "title": "⭐ AniCine",
       "description": "11 Sources / Popup + Redirect Free / Discord",
       "links": [
@@ -2340,6 +2342,32 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[Fireflix](https://fireflix4.pages.dev/)** - 7 Sources"
+    },
+    {
+      "category": "Multi-Server",
+      "title": "⭐ 1Waves, 1Flow or 1Tube",
+      "description": "8 Sources / 4K Note",
+      "links": [
+        {
+          "label": "1Waves",
+          "url": "http://1waves.gd/"
+        },
+        {
+          "label": "1Flow",
+          "url": "http://1flow.st"
+        },
+        {
+          "label": "1Tube",
+          "url": "https://www.1tube.org/"
+        },
+        {
+          "label": "4K Note",
+          "url": "https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[1Waves](http://1waves.gd/)**, [1Flow](http://1flow.st) or [1Tube](https://www.1tube.org/) - 8 Sources / [4K Note](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/1wave-note.md)"
     },
     {
       "category": "Multi-Server",
