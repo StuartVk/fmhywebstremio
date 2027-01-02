@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FMHY official wiki",
   "sourceUrl": "https://github.com/fmhy/FMHY/wiki/Streaming",
-  "fetchedAt": "2027-01-01T12:51:53.263Z",
+  "fetchedAt": "2027-01-02T11:30:57.604Z",
   "entryCount": 229,
   "categories": [
     "Stream Aggregators",
@@ -17,32 +17,6 @@
   ],
   "note": "Directory metadata only. Listing does not imply authorization, availability, compatibility, or Stremio playback support.",
   "entries": [
-    {
-      "category": "Stream Aggregators",
-      "title": "🌟 Vivarium, 2 or Sinya",
-      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
-      "links": [
-        {
-          "label": "Vivarium",
-          "url": "https://vivarium.st/"
-        },
-        {
-          "label": "2",
-          "url": "https://vivarium.cx/"
-        },
-        {
-          "label": "Sinya",
-          "url": "https://sinya.st/"
-        },
-        {
-          "label": "Discord",
-          "url": "https://discord.gg/pxVxUdFxj5"
-        }
-      ],
-      "directoryOnly": true,
-      "playbackIntegration": "not-implemented",
-      "sourceLine": "🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
-    },
     {
       "category": "Stream Aggregators",
       "title": "🌟 ArrowTV, 2 or Cinezo, 2",
@@ -349,25 +323,29 @@
     },
     {
       "category": "Stream Aggregators",
-      "title": "⭐ BingeBang",
-      "description": "4K / External Subs / Ad-Toggle / Status / Discord",
+      "title": "🌟 Vivarium, 2 or Sinya",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
-          "label": "BingeBang",
-          "url": "https://bingebang.sx/"
+          "label": "Vivarium",
+          "url": "https://vivarium.st/"
         },
         {
-          "label": "Status",
-          "url": "https://bingebang.club/"
+          "label": "2",
+          "url": "https://vivarium.cx/"
+        },
+        {
+          "label": "Sinya",
+          "url": "https://sinya.st/"
         },
         {
           "label": "Discord",
-          "url": "https://discord.com/invite/v3EmsANYNM"
+          "url": "https://discord.gg/pxVxUdFxj5"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
+      "sourceLine": "🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)"
     },
     {
       "category": "Stream Aggregators",
@@ -588,7 +566,7 @@
     {
       "category": "Stream Aggregators",
       "title": "⭐ Daoban, 2, 3",
-      "description": "4K / Dual Audio / External Subs / Popup + Redirect Free / Discord",
+      "description": "4K / Dual Audio / External Subs / Ad-Toggle / Discord",
       "links": [
         {
           "label": "Daoban",
@@ -609,7 +587,7 @@
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Daoban](https://daoban.lol/)**, [2](https://daoban.mom/), [3](https://daoban.live/) - 4K / Dual Audio / External Subs / Popup + Redirect Free / [Discord](https://discord.com/invite/BGDypgnpUm)"
+      "sourceLine": "⭐ **[Daoban](https://daoban.lol/)**, [2](https://daoban.mom/), [3](https://daoban.live/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.com/invite/BGDypgnpUm)"
     },
     {
       "category": "Stream Aggregators",
@@ -694,6 +672,28 @@
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
       "sourceLine": "⭐ **[Spacedom](https://spacedom.live/)**, [2](https://grand.spacedom.vip/), [3](https://spacedom.vip/) - 4K / Dual Audio / Popup + Redirect Free / [Discord](https://discord.com/invite/6NU9thcPYs)"
+    },
+    {
+      "category": "Stream Aggregators",
+      "title": "⭐ BingeBang",
+      "description": "4K / External Subs / Ad-Toggle / Status / Discord",
+      "links": [
+        {
+          "label": "BingeBang",
+          "url": "https://bingebang.sx/"
+        },
+        {
+          "label": "Status",
+          "url": "https://bingebang.club/"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/v3EmsANYNM"
+        }
+      ],
+      "directoryOnly": true,
+      "playbackIntegration": "not-implemented",
+      "sourceLine": "⭐ **[BingeBang](https://bingebang.sx/)** - 4K / External Subs / Ad-Toggle / [Status](https://bingebang.club/) / [Discord](https://discord.com/invite/v3EmsANYNM)"
     },
     {
       "category": "Stream Aggregators",
@@ -1732,12 +1732,12 @@
       "links": [
         {
           "label": "Moovie",
-          "url": "https://moovie.fun/"
+          "url": "https://moovie.sbs/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "⭐ **[Moovie](https://moovie.fun/)** - Dual Audio / External Subtitles / Pop up + Redirect Free"
+      "sourceLine": "⭐ **[Moovie](https://moovie.sbs/)** - Dual Audio / External Subtitles / Pop up + Redirect Free"
     },
     {
       "category": "Dedicated-Server",
@@ -3037,7 +3037,7 @@
     },
     {
       "category": "Stream Lounges",
-      "title": "⁠SPELUNKR / Discord or ⁠BackWhenTV",
+      "title": "⁠SPELUNKR / Discord or ⁠BackWhenTV (ask for pin)",
       "description": "Cable TV Style Archive Stream Browsers",
       "links": [
         {
@@ -3050,12 +3050,12 @@
         },
         {
           "label": "⁠BackWhenTV",
-          "url": "https://www.backwhentv.com/tv/"
+          "url": "https://retroguideapp.com/"
         }
       ],
       "directoryOnly": true,
       "playbackIntegration": "not-implemented",
-      "sourceLine": "[⁠SPELUNKR](https://spelunkr.tv/) / [Discord](https://discord.gg/QhtW9DcRR3) or [⁠BackWhenTV](https://www.backwhentv.com/tv/) - Cable TV Style Archive Stream Browsers"
+      "sourceLine": "[⁠SPELUNKR](https://spelunkr.tv/) / [Discord](https://discord.gg/QhtW9DcRR3) or [⁠BackWhenTV](https://retroguideapp.com/) (ask for pin) - Cable TV Style Archive Stream Browsers"
     },
     {
       "category": "Stream Lounges",
